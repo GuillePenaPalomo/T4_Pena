@@ -4,6 +4,12 @@
  * de características del ESP32-S3, mide de 0 a 2900 mV, con un error total de
  * ±50 mV una vez calibrado. El sensor da de 0 a 2500 mV. La calibración por
  * ajuste de curva convierte la lectura en milivoltios.
+ *
+ * El ESP32 clásico (WROOM-32) no tiene ajuste de curva: su calibración es por
+ * ajuste de una recta, con una ordenada en el origen de unos 142 mV a 12 dB.
+ * Por eso en ese chip la fuerza leída no baja de unos 1,1 N, aunque la pinza no
+ * toque nada, y el umbral de contacto tiene que quedar por encima
+ * (controlador/sdkconfig.defaults).
  */
 #include "sensor_fuerza.h"
 
@@ -40,6 +46,7 @@ esp_err_t sensor_fuerza_iniciar(gpio_num_t pin)
     };
     ESP_RETURN_ON_ERROR(adc_oneshot_config_channel(adc, canal, &ccfg), TAG, "canal");
 
+#if ADC_CALI_SCHEME_CURVE_FITTING_SUPPORTED
     adc_cali_curve_fitting_config_t kcfg = {
         .unit_id = ADC_UNIT_1,
         .chan = canal,
@@ -48,6 +55,20 @@ esp_err_t sensor_fuerza_iniciar(gpio_num_t pin)
     };
     ESP_RETURN_ON_ERROR(adc_cali_create_scheme_curve_fitting(&kcfg, &cali), TAG,
                         "calibracion");
+#else
+    adc_cali_line_fitting_config_t kcfg = {
+        .unit_id = ADC_UNIT_1,
+        .atten = ADC_ATTEN_DB_12,
+        .bitwidth = ADC_BITWIDTH_DEFAULT,
+#if CONFIG_IDF_TARGET_ESP32
+        /* La referencia nominal, en mV. Solo se usa si el chip no tiene la
+         * suya grabada en los eFuse. */
+        .default_vref = 1100,
+#endif
+    };
+    ESP_RETURN_ON_ERROR(adc_cali_create_scheme_line_fitting(&kcfg, &cali), TAG,
+                        "calibracion");
+#endif
     return ESP_OK;
 }
 
