@@ -11,6 +11,8 @@
 #include "apriete.h"
 #include "esp_timer.h"
 #include "estado.h"
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
 #include "ordenes.h"
 #include "requisitos.h"
 #include "sdkconfig.h"
@@ -168,6 +170,34 @@ static void cmd_tiempos(const char *args)
     printf("Suma de max/periodo de las tres periodicas: %.2f %%\n", 100.0 * u);
 }
 
+/* La pila de una tarea. La marca de agua es la pila que le ha quedado libre en
+ * su peor momento desde que arrancó, así que solo dice algo después de haber
+ * provocado lo que más la hace trabajar. En ESP-IDF, la pila asignada y la
+ * marca de agua van en bytes, no en palabras. */
+static void linea_pila(const char *nombre, uint32_t asignada)
+{
+    TaskHandle_t t = xTaskGetHandle(nombre);
+    if (t == NULL) {
+        printf("  %-11s no hay ninguna tarea con ese nombre\n", nombre);
+        return;
+    }
+    uint32_t libre = (uint32_t)uxTaskGetStackHighWaterMark(t);
+    printf("  %-11s asignada %5lu, minima libre %5lu, usada como mucho %5lu, margen %5.1f %%\n",
+           nombre, (unsigned long)asignada, (unsigned long)libre,
+           (unsigned long)(asignada - libre), 100.0 * libre / asignada);
+}
+
+static void cmd_pila(const char *args)
+{
+    (void)args;
+    printf("Pila de cada tarea desde el arranque, en bytes:\n");
+    linea_pila("vigilante", PILA_VIGILANTE);
+    linea_pila("apriete", PILA_APRIETE);
+    linea_pila("telemetria", PILA_TELEMETRIA);
+    linea_pila("pulsador", PILA_PULSADOR);
+    linea_pila("consola", pila_consola);
+}
+
 const consola_comando_t pinza_control_comandos[] = {
     { "cerrar", NULL, "Cierra la pinza y aprieta el objeto", cmd_cerrar },
     { "abrir", NULL, "Abre la pinza", cmd_abrir },
@@ -177,6 +207,7 @@ const consola_comando_t pinza_control_comandos[] = {
     { "telemetria", "on|off", "Escribe el estado cada 100 ms", cmd_telemetria },
     { "medidas", "[borrar]", "Tiempos medidos de RT1 a RT5", cmd_medidas },
     { "tiempos", "[borrar]", "Tiempo de CPU por activacion de cada tarea", cmd_tiempos },
+    { "pila", NULL, "Pila asignada, minima libre y usada de cada tarea", cmd_pila },
 };
 
 const size_t pinza_control_n_comandos =

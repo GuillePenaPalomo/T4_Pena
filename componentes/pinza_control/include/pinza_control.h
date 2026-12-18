@@ -12,6 +12,7 @@
 #pragma once
 
 #include <stddef.h>
+#include <stdint.h>
 #include "consola.h"
 #include "driver/gpio.h"
 #include "esp_err.h"
@@ -24,6 +25,7 @@ typedef struct {
     gpio_num_t pulsador;        /* entre el pin y masa                         */
     gpio_num_t alarma;          /* LED de alarma, activo a nivel alto          */
     int nucleo;                 /* núcleo de todas las tareas del control      */
+    uint32_t pila_consola;      /* la de la consola, en bytes, para ctrl pila  */
 } pinza_control_config_t;
 
 /* Crea lo que comparten las tareas y después las tareas. Devuelve un error,
