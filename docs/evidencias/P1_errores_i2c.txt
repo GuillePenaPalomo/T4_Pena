@@ -1,0 +1,37 @@
+ctrl tiempos borrar
+Tiempos borrados
+> ctrl cerrar
+> ctrl estado
+Modo FALLO. Fuerza 4.45 N (objetivo 5.0, maxima 15)
+Posicion 37.75 mm, consigna 37.53 mm, corriente 152 mA. Alarma ENCENDIDA
+Plazos del mutex vencidos: 0
+> ctrl reconocer
+> ctrl cerrar
+> ctrl estado
+Modo FALLO. Fuerza 4.59 N (objetivo 5.0, maxima 15)
+Posicion 37.71 mm, consigna 37.48 mm, corriente 155 mA. Alarma ENCENDIDA
+Plazos del mutex vencidos: 0
+> ctrl reconocer
+> ctrl cerrar
+> ctrl estado
+Modo FALLO. Fuerza 4.50 N (objetivo 5.0, maxima 15)
+Posicion 37.75 mm, consigna 37.53 mm, corriente 152 mA. Alarma ENCENDIDA
+Plazos del mutex vencidos: 0
+> ctrl reconocer
+> ctrl cerrar
+> ctrl abrir
+> ctrl tiempos
+Tiempo de CPU por activacion (sin esperas ni expulsiones):
+  vigilante      489 activaciones, medio    27.8 us, max     64 us, periodo  20 ms, max/periodo  0.32 %
+  apriete        978 activaciones, medio   545.8 us, max    778 us, periodo  10 ms, max/periodo  7.78 %
+  pulsador         3 activaciones, medio    73.3 us, max     83 us, por evento
+  telemetria      98 activaciones, medio    27.8 us, max     32 us, periodo 100 ms, max/periodo  0.03 %
+Suma de max/periodo de las tres periodicas: 8.13 %
+> ctrl pila
+Pila de cada tarea desde el arranque, en bytes:
+  vigilante   asignada  3072, minima libre  2652, usada como mucho   420, margen  86.3 %
+  apriete     asignada  4096, minima libre  3004, usada como mucho  1092, margen  73.3 %
+  telemetria  asignada  4096, minima libre  2912, usada como mucho  1184, margen  71.1 %
+  pulsador    asignada  3072, minima libre  2508, usada como mucho   564, margen  81.6 %
+  consola     asignada  4096, minima libre  2680, usada como mucho  1416, margen  65.4 %
+> 

@@ -1,8 +1,14 @@
 # Valores de partida del proyecto. Este fichero se escribe a mano y se versiona.
 # sdkconfig lo genera la herramienta y no se versiona.
 
-# Sin esto, el destino de compilacion por omision no es el de la asignatura.
-CONFIG_IDF_TARGET="esp32s3"
+# La placa del control es un ESP32-WROOM-32. La que simula la pinza es un
+# ESP32-S3 (simulador/sdkconfig.defaults).
+CONFIG_IDF_TARGET="esp32"
+
+# Umbral de contacto, en decimas de newton. El ADC del ESP32 no da menos de
+# unos 142 mV, que son 1,1 N: con el umbral original, 0,5 N, la pinza detecta
+# un contacto falso nada mas cerrar.
+CONFIG_PINZA_FUERZA_CONTACTO_DN=15
 
 # Frecuencia del tick del planificador. A 1000 Hz el tick dura 1 ms. Es la
 # frecuencia de todos los proyectos de la asignatura.

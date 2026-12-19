@@ -8,7 +8,8 @@
 #include "esp_err.h"
 #include "driver/gpio.h"
 
-/* El pin tiene que ser del ADC1 (GPIO1 a GPIO10 en el ESP32-S3). */
+/* El pin tiene que ser del ADC1 (GPIO1 a GPIO10 en el ESP32-S3, GPIO32 a
+ * GPIO39 en el ESP32). */
 esp_err_t sensor_fuerza_iniciar(gpio_num_t pin);
 
 /* Lee la fuerza, en N. Devuelve false si la lectura ha fallado. */

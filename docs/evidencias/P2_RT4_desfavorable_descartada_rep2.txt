@@ -1,0 +1,1256 @@
+ctrl medidas borrar
+Medidas borradas
+> ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+T 61241 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria              1 medidas, ultima      1.4 ms, peor      1.4 ms, limite   10.0 ms: cumple
+T 61341 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+T 61441 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria              3 medidas, ultima      0.1 ms, peor     10.0 ms, limite   10.0 ms: cumple
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 61541 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 61641 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria              5 medidas, ultima      7.7 ms, peor     10.0 ms, limite   10.0 ms: cumple
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 61741 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 61841 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria              7 medidas, ultima      6.1 ms, peor     10.0 ms, limite   10.0 ms: cumple
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 61941 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 62041 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria              9 medidas, ultima      0.0 ms, peor     10.0 ms, limite   10.0 ms: cumple
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 62141 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 62241 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria             11 medidas, ultima      0.0 ms, peor     10.0 ms, limite   10.0 ms: cumple
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 62341 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 62441 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria             13 medidas, ultima      0.0 ms, peor     10.0 ms, limite   10.0 ms: cumple
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 62541 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 62641 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria             15 medidas, ultima      0.0 ms, peor     10.0 ms, limite   10.0 ms: cumple
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 62741 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 62841 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria             17 medidas, ultima      0.0 ms, peor     10.0 ms, limite   10.0 ms: cumple
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 62941 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 63041 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 79.80 mm | cons 79.60 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             19 medidas, ultima      1.5 ms, peor     10.0 ms, limite   10.0 ms: cumple
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 63141 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 77.80 mm | cons 77.60 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 63241 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 75.80 mm | cons 75.60 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             21 medidas, ultima     10.8 ms, peor     10.8 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 63341 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 73.80 mm | cons 73.60 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 63441 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 71.80 mm | cons 71.60 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             23 medidas, ultima      9.4 ms, peor     10.8 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 63541 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 69.80 mm | cons 69.60 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 63641 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 67.80 mm | cons 67.60 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             25 medidas, ultima      6.5 ms, peor     10.8 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 63741 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 65.80 mm | cons 65.60 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 63841 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 63.80 mm | cons 63.60 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             27 medidas, ultima      0.0 ms, peor     10.8 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 63941 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 61.80 mm | cons 61.60 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 64041 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 59.80 mm | cons 59.60 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             29 medidas, ultima      5.9 ms, peor     10.8 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 64141 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 57.80 mm | cons 57.60 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 64241 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 55.80 mm | cons 55.60 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             31 medidas, ultima      0.0 ms, peor     10.8 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 64341 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 53.80 mm | cons 53.60 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 64441 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 51.80 mm | cons 51.60 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             33 medidas, ultima      1.6 ms, peor     10.8 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 64541 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 49.80 mm | cons 49.60 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 64641 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 47.80 mm | cons 47.60 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             35 medidas, ultima      8.9 ms, peor     10.8 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+T 64741 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 45.80 mm | cons 45.60 mm | I  40 mA
+> ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 64841 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 43.80 mm | cons 43.60 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             37 medidas, ultima     11.5 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 64941 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 41.80 mm | cons 41.60 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 65041 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 39.82 mm | cons 39.60 mm | I  49 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             39 medidas, ultima     10.8 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 65141 ms | APRETANDO | F  3.42 N (obj  5.0) | pos 38.26 mm | cons 37.93 mm | I 127 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 65241 ms | APRETANDO | F  4.76 N (obj  5.0) | pos 37.60 mm | cons 37.33 mm | I 160 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             41 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 65341 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 65441 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             43 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 65541 ms | APRETANDO | F  4.82 N (obj  5.0) | pos 37.51 mm | cons 37.24 mm | I 165 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 65641 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             45 medidas, ultima      2.5 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 65741 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 65841 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             47 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 65941 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 66041 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             49 medidas, ultima      1.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 66141 ms | APRETANDO | F  4.87 N (obj  5.0) | pos 37.51 mm | cons 37.25 mm | I 165 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 66241 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.49 mm | cons 37.23 mm | I 165 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             51 medidas, ultima     10.8 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 66341 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 66441 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.50 mm | cons 37.24 mm | I 165 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             53 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 66541 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 66641 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             55 medidas, ultima      2.2 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 66741 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 66841 ms | APRETANDO | F  5.22 N (obj  5.0) | pos 37.49 mm | cons 37.27 mm | I 165 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             57 medidas, ultima      7.6 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 66941 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.50 mm | cons 37.24 mm | I 165 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 67041 ms | APRETANDO | F  4.84 N (obj  5.0) | pos 37.51 mm | cons 37.24 mm | I 165 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             59 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 67141 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.52 mm | cons 37.26 mm | I 164 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 67241 ms | ABRIENDO  | F  1.14 N (obj  5.0) | pos 41.44 mm | cons 80.00 mm | I  65 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             61 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 67341 ms | ABRIENDO  | F  1.14 N (obj  5.0) | pos 46.44 mm | cons 80.00 mm | I  65 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 67441 ms | ABRIENDO  | F  1.14 N (obj  5.0) | pos 51.44 mm | cons 80.00 mm | I  65 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             63 medidas, ultima      0.1 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 67541 ms | ABRIENDO  | F  1.14 N (obj  5.0) | pos 56.44 mm | cons 80.00 mm | I  65 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 67641 ms | ABRIENDO  | F  1.14 N (obj  5.0) | pos 61.44 mm | cons 80.00 mm | I  65 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             65 medidas, ultima     10.8 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 67741 ms | ABRIENDO  | F  1.14 N (obj  5.0) | pos 66.39 mm | cons 80.00 mm | I  65 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 67841 ms | ABRIENDO  | F  1.14 N (obj  5.0) | pos 71.44 mm | cons 80.00 mm | I  65 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             67 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 67941 ms | ABRIENDO  | F  1.14 N (obj  5.0) | pos 76.44 mm | cons 80.00 mm | I  65 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 68041 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             69 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 68141 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 68241 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             71 medidas, ultima      2.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+T 68341 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+> ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 68441 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             73 medidas, ultima     10.8 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+T 68541 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 68641 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             75 medidas, ultima      4.8 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 68741 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 68841 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             77 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 68941 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 69041 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             79 medidas, ultima      6.7 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 69141 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 69241 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             81 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 69341 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 69441 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             83 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 69541 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 69641 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             85 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 69741 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 69841 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             87 medidas, ultima      6.2 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 69941 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 70041 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             89 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 70141 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 70241 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             91 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 70341 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 70441 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             93 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 70541 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 70641 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             95 medidas, ultima      0.3 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 70741 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 70841 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             97 medidas, ultima      7.6 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+T 70941 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+> ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 71041 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     41.9 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria             99 medidas, ultima     10.8 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 71141 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 71241 ms | ESPERA    | F  1.14 N (obj  5.0) | pos 80.00 mm | cons 80.00 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           3 medidas, ultima     32.1 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria            101 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 71341 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 78.60 mm | cons 78.40 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 71441 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 76.60 mm | cons 76.40 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           3 medidas, ultima     32.1 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria            103 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 71541 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 74.60 mm | cons 74.40 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 71641 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 72.60 mm | cons 72.40 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           3 medidas, ultima     32.1 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria            105 medidas, ultima      3.7 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 71741 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 70.60 mm | cons 70.40 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 71841 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 68.60 mm | cons 68.40 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           3 medidas, ultima     32.1 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria            107 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 71941 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 66.60 mm | cons 66.40 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 72041 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 64.60 mm | cons 64.40 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           3 medidas, ultima     32.1 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria            109 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 72141 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 62.60 mm | cons 62.40 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+T 72241 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 60.60 mm | cons 60.40 mm | I  40 mA
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           3 medidas, ultima     32.1 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria            111 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 72341 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 58.60 mm | cons 58.40 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 72441 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 56.60 mm | cons 56.40 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           3 medidas, ultima     32.1 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria            113 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 72541 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 54.60 mm | cons 54.40 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 72641 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 52.60 mm | cons 52.40 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           3 medidas, ultima     32.1 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria            115 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> T 72741 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 50.60 mm | cons 50.40 mm | I  40 mA
+ctrl help
+Comandos de ctrl:
+  ctrl cerrar                     Cierra la pinza y aprieta el objeto
+  ctrl abrir                      Abre la pinza
+  ctrl fuerza <N>                 Cambia la fuerza de apriete
+  ctrl reconocer                  Sale de FALLO. La pinza queda quieta
+  ctrl estado                     Modo, fuerza, posicion, consigna, corriente y alarma
+  ctrl telemetria on|off          Escribe el estado cada 100 ms
+  ctrl medidas [borrar]           Tiempos medidos de RT1 a RT5
+  ctrl tiempos [borrar]           Tiempo de CPU por activacion de cada tarea
+  ctrl pila                       Pila asignada, minima libre y usada de cada tarea
+> T 72841 ms | CERRANDO  | F  1.14 N (obj  5.0) | pos 48.60 mm | cons 48.40 mm | I  40 mA
+ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           3 medidas, ultima     32.1 ms, peor     41.9 ms, limite   50.0 ms: cumple
+E (73167) i2c.master: I2C bus is still busy but software timeout detected
+W (73181) i2c.common: GPIO 21 is not usable, maybe conflict with others
+W (73182) i2c.common: GPIO 22 is not usable, maybe conflict with others
+W (73195) i2c.common: GPIO 21 is not usable, maybe conflict with others
+W (73196) i2c.common: GPIO 22 is not usable, maybe conflict with others
+  RT5 retraso de la telemetria            117 medidas, ultima      0.0 ms, peor     11.5 ms, limite   10.0 ms: NO CUMPLE
+T 72941 ms | FALLO     | F  1.14 N (obj  5.0) | pos 47.40 mm | cons 47.60 mm | I  40 mA
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    129.2 ms, peor    129.2 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                       1 medidas, ultima     37.9 ms, peor     37.9 ms, limite   50.0 ms: cumple
+  RT4 pulsacion -> orden atendida           3 medidas, ultima     32.1 ms, peor     41.9 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria            118 medidas, ultima     12.4 ms, peor     12.4 ms, limite   10.0 ms: NO CUMPLE
+T 73041 ms | FALLO     | F  1.14 N (obj  5.0) | pos 47.60 mm | cons 47.60 mm | I  40 mA
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 1
+> 

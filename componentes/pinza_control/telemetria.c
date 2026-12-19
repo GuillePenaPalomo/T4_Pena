@@ -12,6 +12,7 @@
 #include <stdio.h>
 
 #include "esp_timer.h"
+#include "esperas.h"
 #include "estado.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
@@ -56,6 +57,7 @@ static void tarea_telemetria(void *arg)
                e.posicion_mm, e.consigna_mm, e.corriente_ma);
         /* El retraso se mide cuando la línea ya está escrita. */
         int64_t t_escrita = esp_timer_get_time();
+        esperas_anotar(ESPERA_UART, (uint32_t)(t_escrita - t));
         if (t_primera == 0) {
             t_primera = t_escrita;
             k = 0;

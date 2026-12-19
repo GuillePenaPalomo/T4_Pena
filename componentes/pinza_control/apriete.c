@@ -19,6 +19,7 @@
 #include "actuador.h"
 #include "esp_check.h"
 #include "esp_timer.h"
+#include "esperas.h"
 #include "estado.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
@@ -211,7 +212,9 @@ static void tarea_apriete(void *arg)
         /* El actuador responde bien si la transacción I2C termina sin error
          * y su contador ha avanzado. */
         actuador_medida_t m;
+        int64_t t_i2c = esp_timer_get_time();
         bool actuador_ok = actuador_leer(&m) == ESP_OK;
+        uint32_t espera_i2c_us = (uint32_t)(esp_timer_get_time() - t_i2c);
         if (actuador_ok) {
             /* Si el contador del actuador no ha cambiado, el actuador no ha
              * avanzado desde la lectura anterior: también es un fallo. */
@@ -245,8 +248,11 @@ static void tarea_apriete(void *arg)
         /* 5. Actuar, informar y publicar. */
         bool enviada = false;
         if (actuador_ok) {
+            t_i2c = esp_timer_get_time();
             enviada = actuador_consigna(pinza_centesimas(e.consigna_mm)) == ESP_OK;
+            espera_i2c_us += (uint32_t)(esp_timer_get_time() - t_i2c);
         }
+        esperas_anotar(ESPERA_I2C, espera_i2c_us);
         if (sobrefuerza && enviada) {
             medidas_anotar(RT1, (uint32_t)(esp_timer_get_time() - t_muestra));
         }

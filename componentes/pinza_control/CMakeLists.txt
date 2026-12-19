@@ -5,7 +5,7 @@
 # codigo: el mapa de registros, el maestro I2C, el ADC y esp_timer.
 idf_component_register(SRCS "pinza_control.c" "apriete.c" "vigilante.c" "pulsador.c"
                             "telemetria.c" "estado.c" "actuador.c" "sensor_fuerza.c"
-                            "comandos_control.c" "tiempos.c"
+                            "comandos_control.c" "tiempos.c" "esperas.c"
                        INCLUDE_DIRS "include"
                        REQUIRES consola esp_driver_gpio
                        PRIV_REQUIRES pinza_i2c esp_driver_i2c esp_adc esp_timer)

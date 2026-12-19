@@ -10,7 +10,10 @@
 
 #include "apriete.h"
 #include "esp_timer.h"
+#include "esperas.h"
 #include "estado.h"
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
 #include "ordenes.h"
 #include "requisitos.h"
 #include "sdkconfig.h"
@@ -168,6 +171,62 @@ static void cmd_tiempos(const char *args)
     printf("Suma de max/periodo de las tres periodicas: %.2f %%\n", 100.0 * u);
 }
 
+/* La pila de una tarea. La marca de agua es la pila que le ha quedado libre en
+ * su peor momento desde que arrancó, así que solo dice algo después de haber
+ * provocado lo que más la hace trabajar. En ESP-IDF, la pila asignada y la
+ * marca de agua van en bytes, no en palabras. */
+static void linea_pila(const char *nombre, uint32_t asignada)
+{
+    TaskHandle_t t = xTaskGetHandle(nombre);
+    if (t == NULL) {
+        printf("  %-11s no hay ninguna tarea con ese nombre\n", nombre);
+        return;
+    }
+    uint32_t libre = (uint32_t)uxTaskGetStackHighWaterMark(t);
+    printf("  %-11s asignada %5lu, minima libre %5lu, usada como mucho %5lu, margen %5.1f %%\n",
+           nombre, (unsigned long)asignada, (unsigned long)libre,
+           (unsigned long)(asignada - libre), 100.0 * libre / asignada);
+}
+
+static void cmd_pila(const char *args)
+{
+    (void)args;
+    printf("Pila de cada tarea desde el arranque, en bytes:\n");
+    linea_pila("vigilante", PILA_VIGILANTE);
+    linea_pila("apriete", PILA_APRIETE);
+    linea_pila("telemetria", PILA_TELEMETRIA);
+    linea_pila("pulsador", PILA_PULSADOR);
+    linea_pila("consola", pila_consola);
+}
+
+static void linea_espera(const char *que, const espera_medida_t *s)
+{
+    if (s->n == 0) {
+        printf("  %-40s sin medidas\n", que);
+        return;
+    }
+    printf("  %-40s %6lu veces, media %7.1f us, max %6lu us\n", que, (unsigned long)s->n,
+           (double)s->suma_us / s->n, (unsigned long)s->max_us);
+}
+
+static void cmd_esperas(const char *args)
+{
+    if (strcmp(args, "borrar") == 0) {
+        esperas_borrar();
+        printf("Esperas borradas\n");
+        return;
+    }
+    if (*args != '\0') {
+        printf("Uso: ctrl esperas [borrar]\n");
+        return;
+    }
+    espera_medida_t s[N_ESPERAS];
+    esperas_copiar(s);
+    printf("Duracion de las operaciones que esperan (espera, CPU y expulsiones):\n");
+    linea_espera("apriete, I2C de un ciclo", &s[ESPERA_I2C]);
+    linea_espera("telemetria, printf de una linea", &s[ESPERA_UART]);
+}
+
 const consola_comando_t pinza_control_comandos[] = {
     { "cerrar", NULL, "Cierra la pinza y aprieta el objeto", cmd_cerrar },
     { "abrir", NULL, "Abre la pinza", cmd_abrir },
@@ -177,6 +236,8 @@ const consola_comando_t pinza_control_comandos[] = {
     { "telemetria", "on|off", "Escribe el estado cada 100 ms", cmd_telemetria },
     { "medidas", "[borrar]", "Tiempos medidos de RT1 a RT5", cmd_medidas },
     { "tiempos", "[borrar]", "Tiempo de CPU por activacion de cada tarea", cmd_tiempos },
+    { "pila", NULL, "Pila asignada, minima libre y usada de cada tarea", cmd_pila },
+    { "esperas", "[borrar]", "Duracion de las esperas en el I2C y en la UART", cmd_esperas },
 };
 
 const size_t pinza_control_n_comandos =

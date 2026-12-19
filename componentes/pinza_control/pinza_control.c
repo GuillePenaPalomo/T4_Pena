@@ -14,10 +14,12 @@
 #include "ordenes.h"
 #include "pulsador.h"
 #include "sensor_fuerza.h"
+#include "tareas_control.h"
 #include "telemetria.h"
 #include "vigilante.h"
 
 QueueHandle_t cola_ordenes;
+uint32_t pila_consola;
 
 esp_err_t pinza_control_iniciar(const pinza_control_config_t *c)
 {
@@ -28,6 +30,7 @@ esp_err_t pinza_control_iniciar(const pinza_control_config_t *c)
         return ESP_ERR_INVALID_ARG;
     }
 
+    pila_consola = c->pila_consola;
     estado_iniciar();
     cola_ordenes = xQueueCreate(LARGO_COLA_ORDENES, sizeof(orden_t));
     if (cola_ordenes == NULL) {
