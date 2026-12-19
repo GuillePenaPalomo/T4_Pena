@@ -77,6 +77,53 @@ Pendiente.
 
 ## P3 · Prueba de robustez
 
+### Ficha de la prueba
+
+Escrita y subida antes de ejecutar.
+
+| Campo | Contenido |
+| --- | --- |
+| Identificador | PR-CONGELAR |
+| Requisitos | RF4: si el actuador no responde, la pinza pasa a FALLO, enciende la alarma y solo sale con la orden de reconocer. RT3, firme: la alarma se enciende antes de 50 ms desde la primera de las lecturas fallidas seguidas |
+| Aspecto | Robustez y temporal |
+| Avería | El actuador se atasca con un objeto agarrado: `pinza congelar on` |
+| Procedimiento | Con la pinza apretando el objeto por omisión a 5 N: `ctrl medidas borrar`, telemetría activada y `pinza congelar on`. Se mira el modo y RT3. Después se reconoce con la avería presente, se pide cerrar, se repara con `pinza congelar off`, se comprueba que nada cambia solo, y se reconoce |
+| Condiciones | Dos placas, sin la compilación de prueba |
+| Qué se mide y cómo | El modo y la alarma, con la telemetría y `ctrl estado`. RT3, con `ctrl medidas`: lo anota el vigilante al encender la alarma |
+| Criterio de aceptación | En todas las repeticiones: FALLO y alarma encendida, RT3 ≤ 50 ms (`RT3_MAX_US`), la alarma no se apaga mientras dura la avería, y ESPERA con la alarma apagada al reconocer ya reparada |
+| Repeticiones | Cinco |
+| Evidencia | `docs/evidencias/P3_congelar_rep1_control.txt` y `_pinza.txt`, hasta `rep5` |
+| Resultado | Pendiente |
+
+### Lo esperado
+
+1. **Qué se detecta.** El bus sigue funcionando y las transacciones I2C terminan
+   sin error. Lo que delata la avería es el contador del actuador, que deja de
+   avanzar: `apriete` lo compara con el de la lectura anterior y, si es el mismo,
+   da la lectura por fallida.
+2. **Qué hace el sistema.** Desde la primera lectura fallida, el lazo deja de
+   enviar consignas. Con tres seguidas, el vigilante enciende la alarma en su
+   siguiente comprobación y pone la orden de FALLO en cabeza de la cola. El lazo
+   entra en FALLO en su ciclo siguiente.
+3. **En cuánto tiempo.** La tercera lectura fallida llega 20 ms después de la
+   primera, y el vigilante mira cada 20 ms: RT3 queda entre 20 y 40 ms, por debajo
+   de los 50. Las dos tareas se activan con el mismo tick y con un desfase que se
+   fija al arrancar, así que dentro de un mismo arranque solo deberían salir dos
+   valores, separados 10 ms, según si el lazo falla en un ciclo par o impar del
+   vigilante. En la puesta en marcha, antes de esta ficha, salió un RT3 de 29,5 ms.
+   El otro valor sería entonces unos 39,5 ms.
+4. **Cómo se sale.** Reconocer con la avería presente no sirve: la alarma no se
+   apaga y el vigilante devuelve la pinza a FALLO. En FALLO, la orden de cerrar no
+   se atiende. Reparar el actuador tampoco basta: la pinza sigue en FALLO hasta
+   que se reconoce. Entonces pasa a ESPERA y la alarma se apaga.
+5. **Qué pasa con el objeto.** Al entrar en FALLO la consigna pasa a ser la
+   posición medida, unos 37,5 mm, y no los 37,25 mm con los que apretaba. Cuando
+   el actuador vuelve, la pinza no suelta el objeto, pero aprieta algo menos: con
+   las rigideces del modelo, 20 y 2 N/mm, la posición de equilibrio es
+   (2·40 + 20·37,5)/22 = 37,7 mm, que son unos 4,5 N en lugar de 5.
+
+### Resultados
+
 Pendiente.
 
 ## P4 · Contraste con el análisis
