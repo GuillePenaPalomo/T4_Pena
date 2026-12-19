@@ -1,0 +1,20 @@
+ctrl esperas
+Duracion de las operaciones que esperan (espera, CPU y expulsiones):
+  apriete, I2C de un ciclo                  12296 veces, media  1536.8 us, max   1673 us
+  telemetria, printf de una linea            1224 veces, media  2340.2 us, max   2419 us
+> ctrl tiempos
+Tiempo de CPU por activacion (sin esperas ni expulsiones):
+  vigilante     6153 activaciones, medio    31.4 us, max     39 us, periodo  20 ms, max/periodo  0.20 %
+  apriete      12306 activaciones, medio   592.8 us, max    861 us, periodo  10 ms, max/periodo  8.61 %
+  pulsador    sin medidas
+  telemetria    1231 activaciones, medio  2042.2 us, max   2493 us, periodo 100 ms, max/periodo  2.49 %
+Suma de max/periodo de las tres periodicas: 11.30 %
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda       12 medidas, ultima    130.0 ms, peor    310.0 ms, limite  300.0 ms: NO CUMPLE
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           1224 medidas, ultima      0.0 ms, peor      0.0 ms, limite   10.0 ms: cumple
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> 

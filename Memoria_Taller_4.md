@@ -454,11 +454,119 @@ trama cubriría también los valores corruptos que caen dentro del rango.
 
 ## P4 · Contraste con el análisis
 
-Pendiente.
+Las condiciones son las de U5-S3, que recoge el documento de apoyo del taller. El
+resultado, en una frase: **la cota de RT4 es de 62,5 ms y no garantiza los 50, aunque
+el peor valor observado sea de 41,9.**
 
-## Autoevaluación
+### Cómo se miden las esperas
 
-Pendiente.
+`ctrl tiempos` no ve las esperas. Se ha añadido `ctrl esperas`
+(`componentes/pinza_control/esperas.c`), que toma una marca de tiempo antes y otra
+después de las transacciones I2C de cada ciclo y del `printf()` de cada línea de
+telemetría. Esa duración incluye también la CPU que gasta el controlador del
+periférico y las expulsiones, así que es mayor que la espera pura.
+
+| Operación | Uso normal, media y máximo | Con la carga de P2, media y máximo |
+| --- | --- | --- |
+| Las dos transacciones I2C de un ciclo | 1536,8 y 1673 µs | 1587,2 y 24 008 µs |
+| El `printf()` de una línea | 2340,2 y 2419 µs | 8826,1 y 30 284 µs |
+
+Evidencias: [`P4_esperas_normal.txt`](docs/evidencias/P4_esperas_normal.txt) y
+[`P4_esperas_carga.txt`](docs/evidencias/P4_esperas_carga.txt), con sus sesiones
+completas en
+[`P4_esperas_normal_sesion.txt`](docs/evidencias/P4_esperas_normal_sesion.txt) y
+[`P4_esperas_carga_sesion.txt`](docs/evidencias/P4_esperas_carga_sesion.txt).
+
+### Los datos
+
+En milisegundos. El análisis es el del uso normal, sin errores del I2C y sin que la
+consola escriba a la vez.
+
+| Dato | Medido | Con margen | De dónde sale |
+| --- | --- | --- | --- |
+| C_V | 0,104 | 0,125 | Mayor máximo de todas las pruebas, en P4 con carga |
+| C_A | 0,867 | 1,040 | Máximo de P1 |
+| C_T | 2,500 | 3,000 | Mayor máximo de todas las pruebas, en `P1_errores_i2c_con_mensajes.txt` |
+| C_P | 0,111 | 0,133 | El mismo fichero |
+| S_A | 1,673 | 2,008 | Máximo de `ctrl esperas` en uso normal |
+
+| Dato | Valor | Estimado a partir de |
+| --- | --- | --- |
+| S_T | 0,1 | El `printf()` dura como mucho 2,42 ms y la tarea gasta hasta 2,50 ms de CPU: no se aprecia espera. La línea cabe en la FIFO de la UART si nadie más escribe |
+| b, igual para todas | 0,1 | Dentro del mutex del estado solo se copian o actualizan unas decenas de bytes, y en las secciones críticas, menos. Son unos microsegundos |
+
+**Justificación de los estimados y del margen.** A los datos medidos se les suma un
+20 %, porque un máximo observado no es una cota. Es un criterio propio y no una
+garantía. S_T y b no se han medido: se toman 0,1 ms, muy por encima de los pocos
+microsegundos que sugiere el código. Como S_A incluye CPU que ya está en C_A, esa
+parte se cuenta dos veces, siempre hacia el lado seguro.
+
+### Los tiempos de respuesta
+
+Con margen, en milisegundos:
+
+| Condición | Cálculo | Resultado | Plazo | |
+| --- | --- | --- | --- | --- |
+| R_V = C_V + b | 0,125 + 0,1 | 0,22 | 10 | Cumple |
+| R_A = C_A + S_A + 3b + C_V | 1,040 + 2,008 + 0,3 + 0,125 | 3,47 | 10 | Cumple |
+| R_T = C_T + S_T + 2b + C_V + C_A + S_A | 3,0 + 0,1 + 0,2 + 0,125 + 1,040 + 2,008 | 6,47 | 10 | Cumple |
+| R_P, primera vuelta: 2, 4 y 1 activaciones | 30 + 0,133 + 0,2 + 2·0,125 + 4·3,048 + 3,1 | 45,88 | – | Pasa de 40: hay que iterar |
+| R_P, segunda vuelta: 3, 5 y 1 | 30 + 0,133 + 0,2 + 3·0,125 + 5·3,048 + 3,1 | 49,05 | – | Los recuentos ya no cambian |
+| **RT4 = R_P + 10 + R_A** | 49,05 + 10 + 3,47 | **62,5** | 50 | **No garantizado** |
+
+Con los valores medidos sin ningún margen, la misma cuenta da R_P = 45,8 y
+RT4 = 58,8 ms. Tampoco llega, así que el margen no es la causa.
+
+### Comparación con P2
+
+| | Peor caso observado | Cota | Diferencia |
+| --- | --- | --- | --- |
+| Reposo | 39,1 ms | 62,5 ms | 23,4 ms |
+| Desfavorable | 41,9 ms | 62,5 ms | 20,6 ms, solo orientativa: esa carga queda fuera de los datos del análisis |
+
+**Qué término pesa más.** El mayor son los 30 ms del antirrebote, que son parte del
+diseño y ocurren de verdad. Después van las cinco activaciones de `apriete`, 15,2 ms,
+y ahí está casi todo el pesimismo. La fórmula trata la espera del antirrebote como
+si fuera trabajo, y suma todo lo que se ejecuta mientras tanto. Pero el pulsador
+está dormido esos 30 ms: que el lazo se ejecute entonces no lo retrasa. Además, dos
+tercios de cada activación son S_A, y durante esa espera el procesador está libre.
+El resto de la diferencia viene de sumar los peores casos como si coincidieran: el
+ciclo entero de espera en la cola, la respuesta más larga del lazo y una línea de
+telemetría.
+
+**Qué dice y qué no dice el resultado.** Que lo observado quede por debajo de la
+cota es coherente con el análisis, pero no demuestra que RT4 se cumpla siempre. Que
+la cota pase de 50 tampoco demuestra que se incumpla. Con estos datos, RT4 se cumple
+en todo lo medido y no está garantizado. Para garantizarlo habría que analizar el
+antirrebote como una espera y no como cómputo, o acortarlo.
+
+### Utilización
+
+La suma de C máximo entre periodo de las tres tareas periódicas, con los datos
+medidos, es 0,104/20 + 0,867/10 + 2,5/100 = 11,7 %. `ctrl tiempos` dio un 11,65 % en
+P1 y un 11,30 % en la prueba normal de P4. Coinciden porque parten de los mismos
+máximos. Con el margen del 20 % sube al 14,0 %. El procesador está muy descargado:
+lo que aprieta los plazos son las esperas, no la CPU.
+
+### Lo que el análisis no cubre
+
+**Con la consola escribiendo sin parar, RT1 se incumple.** Llegó a 16,0 ms con un
+límite de 10, y es el único requisito estricto. Las transacciones I2C de un ciclo
+duraron hasta 24,0 ms y el lazo gastó hasta 9,4 ms de CPU, lejos de los datos de las
+tablas. Coincide con los errores del bus descritos en P3: hubo seis en esta prueba.
+Lo más probable es que el tiempo se vaya en escribir los mensajes de error desde el
+propio lazo, que espera entonces a la UART. Las 37 sobrefuerzas de esta prueba
+fueron lecturas falsas, porque la fuerza no pasó de 5,3 N, pero una verdadera se
+habría atendido igual de tarde. El plazo de 4 ms por transacción no basta para
+proteger RT1. Mejoras posibles, sin hacer: quitar esos mensajes en la compilación
+definitiva, dar un buffer de transmisión a la UART y rechazar las lecturas
+imposibles.
+
+**En uso normal, RT2 se incumplió una vez de doce**, con 310 ms y el objeto y la
+fuerza del requisito. La sesión muestra un contacto falso a unos 77 mm, sin nada
+delante: la pinza pasó a APRETANDO antes de tiempo y siguió cerrando hasta el
+objeto. La telemetría no recogió el ciclo que lo causó. Puede ser otra lectura I2C
+corrupta o un valor suelto del ADC, y no se ha determinado.
 
 ## Fuentes y herramientas
 

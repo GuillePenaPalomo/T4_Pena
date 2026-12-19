@@ -4,7 +4,7 @@ Abre las consolas de las dos placas, teclea los comandos de cada prueba y guarda
 en docs/evidencias/ los bytes recibidos, sin retocar. Las pulsaciones las da una
 persona: una ventana dice cuándo pulsar.
 
-    python captura.py <puerto control> <puerto pinza> p1 p2 p2serie3 p3 led
+    python captura.py <puerto control> <puerto pinza> p1 p2 p2serie3 p3 led p4
 
 Hay que cerrar antes los monitores, porque un puerto serie solo admite un programa.
 """
@@ -440,7 +440,38 @@ def led(b):
     decir(f"LED de alarma: {r}")
 
 
-PRUEBAS = {"p1": p1, "p2": p2, "p2serie3": p2_serie3, "p3": p3, "led": led}
+def p4(b):
+    """Las esperas, con el uso normal y con la carga desfavorable de P2. Sin pulsaciones."""
+    c = b.ctrl
+    b.arrancar()
+    for nombre, consola in (("normal", False), ("carga", True)):
+        c.orden("ctrl reconocer")
+        c.orden("ctrl telemetria on")
+        for o in ("medidas", "tiempos", "esperas"):
+            c.orden(f"ctrl {o} borrar")
+        m = c.marca()
+        for _ in range(12):
+            for o in ("ctrl cerrar", "ctrl abrir"):
+                c.orden(o)
+                fin = time.monotonic() + 5
+                while time.monotonic() < fin:
+                    if consola:
+                        c.orden("ctrl help")
+                        c.orden("ctrl medidas")
+                        if b"| FALLO " in c.desde(m)[-400:]:
+                            c.orden("ctrl reconocer")
+                    else:
+                        time.sleep(0.05)
+        b.guardar(f"P4_esperas_{nombre}_sesion.txt", c, m)
+        c.orden("ctrl telemetria off")
+        time.sleep(0.5)
+        m = c.marca()
+        for o in ("esperas", "tiempos", "medidas"):
+            c.orden(f"ctrl {o}")
+        b.guardar(f"P4_esperas_{nombre}.txt", c, m)
+
+
+PRUEBAS = {"p1": p1, "p2": p2, "p2serie3": p2_serie3, "p3": p3, "led": led, "p4": p4}
 
 if __name__ == "__main__":
     if len(sys.argv) < 4 or any(p not in PRUEBAS for p in sys.argv[3:]):
@@ -448,7 +479,8 @@ if __name__ == "__main__":
 
     def trabajo():
         banco = Banco(sys.argv[1], sys.argv[2])
-        aviso.preguntar("¿Empezamos?", "Con la ventana en verde, pulsa y suelta el pulsador de "
+        if sys.argv[3:] != ["p4"]:          # la unica sin pulsaciones
+            aviso.preguntar("¿Empezamos?", "Con la ventana en verde, pulsa y suelta el pulsador de "
                         "la placa una sola vez. En gris, no lo toques.", ["Empezar"])
         for prueba in sys.argv[3:]:
             PRUEBAS[prueba](banco)
