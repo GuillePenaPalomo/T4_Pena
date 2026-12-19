@@ -1,0 +1,83 @@
+ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    120.0 ms, peor    120.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           1 medidas, ultima     31.7 ms, peor     31.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    120.0 ms, peor    120.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     39.1 ms, peor     39.1 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        2 medidas, ultima    120.0 ms, peor    120.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           3 medidas, ultima     31.9 ms, peor     39.1 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        2 medidas, ultima    120.0 ms, peor    120.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           4 medidas, ultima     37.8 ms, peor     39.1 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        3 medidas, ultima    120.0 ms, peor    120.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           5 medidas, ultima     33.0 ms, peor     39.1 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        3 medidas, ultima    120.0 ms, peor    120.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           6 medidas, ultima     31.5 ms, peor     39.1 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        4 medidas, ultima    120.0 ms, peor    120.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           7 medidas, ultima     29.3 ms, peor     39.1 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        4 medidas, ultima    120.0 ms, peor    120.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           8 medidas, ultima     38.9 ms, peor     39.1 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        5 medidas, ultima    130.0 ms, peor    130.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           9 medidas, ultima     37.6 ms, peor     39.1 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        5 medidas, ultima    130.0 ms, peor    130.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida          10 medidas, ultima     30.8 ms, peor     39.1 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> 

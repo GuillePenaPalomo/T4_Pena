@@ -1,0 +1,23 @@
+ctrl tiempos
+Tiempo de CPU por activacion (sin esperas ni expulsiones):
+  vigilante    11833 activaciones, medio    30.1 us, max     83 us, periodo  20 ms, max/periodo  0.41 %
+  apriete      23668 activaciones, medio   638.1 us, max   9453 us, periodo  10 ms, max/periodo 94.53 %
+  pulsador        98 activaciones, medio    82.8 us, max    111 us, por evento
+  telemetria    2365 activaciones, medio  2051.0 us, max   2500 us, periodo 100 ms, max/periodo  2.50 %
+Suma de max/periodo de las tres periodicas: 97.45 %
+> ctrl pila
+Pila de cada tarea desde el arranque, en bytes:
+  vigilante   asignada  3072, minima libre  2524, usada como mucho   548, margen  82.2 %
+  apriete     asignada  4096, minima libre  2124, usada como mucho  1972, margen  51.9 %
+  telemetria  asignada  4096, minima libre  2912, usada como mucho  1184, margen  71.1 %
+  pulsador    asignada  3072, minima libre  2588, usada como mucho   484, margen  84.2 %
+  consola     asignada  4096, minima libre  2680, usada como mucho  1416, margen  65.4 %
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    140.0 ms, peor    140.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                       1 medidas, ultima     28.1 ms, peor     28.1 ms, limite   50.0 ms: cumple
+  RT4 pulsacion -> orden atendida           2 medidas, ultima     36.4 ms, peor     36.4 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria            497 medidas, ultima      0.0 ms, peor     21.2 ms, limite   10.0 ms: NO CUMPLE
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 1
+> 
