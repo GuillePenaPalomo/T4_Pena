@@ -73,6 +73,53 @@ Pendiente.
 
 ## P2 · RT4 desde el flanco
 
+### Ficha de la prueba
+
+Escrita y subida antes de medir.
+
+| Campo | Contenido |
+| --- | --- |
+| Identificador | PT-RT4 |
+| Requisito | RT4, suave: la orden del pulsador se atiende antes de 50 ms desde el flanco con el que empieza la pulsación |
+| Aspecto | Temporal: latencia desde el estímulo |
+| Procedimiento | `ctrl medidas borrar`. Diez pulsaciones a mano, cada una con la pinza ya quieta. Al acabar la serie, `ctrl medidas` |
+| Condiciones | Dos placas, sin la compilación de prueba. **Reposo**: la pinza en ESPERA o apretando, sin telemetría y sin usar la consola hasta que la orden se ha atendido. **Desfavorable**: telemetría activada y la consola escribiendo sin parar, `ctrl help` y `ctrl medidas` alternados, cada uno en cuanto termina el anterior |
+| Qué se mide y cómo | La rutina de interrupción guarda el instante del flanco con `esp_timer_get_time()`, y viaja con la notificación y con la orden. El lazo toma el segundo instante al sacar la orden de la cola y anota la diferencia. `ctrl medidas` da la última, la peor y el número de medidas |
+| Criterio de aceptación | El peor valor de todas las series ≤ 50 ms, `RT4_MAX_US` en `requisitos.h` |
+| Repeticiones | Tres series de diez pulsaciones en cada condición |
+| Evidencia | `docs/evidencias/P2_RT4_reposo_serie1.txt` a `serie3`, y `P2_RT4_desfavorable_serie1.txt` a `serie3` |
+| Esperado en reposo | Entre 30 y 42 ms, con un valor típico de unos 36 ms |
+| Esperado en la desfavorable | Entre 30 y 46 ms |
+| Resultado | Pendiente |
+| Comparación con el análisis | En P4 |
+
+**De dónde sale lo esperado en reposo.** RT4 es la suma de tres partes:
+
+1. El antirrebote, `vTaskDelay()` de 30 ticks: entre 29 y 30 ms, según en qué
+   punto del tick llega el flanco.
+2. La espera en la cola. El pulsador se despierta en un tick, y el lazo también,
+   uno de cada diez. Si coinciden, el lazo va primero por prioridad, pero mientras
+   espera al bus I2C deja el procesador, el pulsador envía su orden y el lazo la
+   recoge en ese mismo ciclo. El peor caso es despertarse un tick después que el
+   lazo: 9 ms de espera. Como el flanco llega en cualquier momento, todos los
+   valores de 0 a 9 ms son igual de probables.
+3. Lo que tarda el lazo en llegar a la cola desde que se activa: lee antes el ADC
+   y los 8 bytes de la medida por I2C, entre 1 y 2 ms.
+
+El mínimo es 29 + 0 + 1 = 30 ms y el máximo, 30 + 9 + 2 = 41 ms, que se deja en 42
+por las expulsiones del vigilante.
+
+**Justificación de la condición desfavorable.** El pulsador es la tarea de menos
+prioridad de las que tienen plazo, así que se elige lo que puede retrasarlo. Por
+arriba, la telemetría le quita el procesador cuando escribe una línea. Por abajo,
+la consola: si la telemetría espera el cerrojo de `stdout` que retiene la consola,
+esta hereda su prioridad y pasa por delante del pulsador. Además, la consola toma
+el mutex del estado que también usa el lazo. El pulsador se puede retrasar así
+unos 4 ms más, y si por ese retraso pierde el ciclo del lazo, espera al siguiente:
+de ahí los 46 ms.
+
+### Resultados
+
 Pendiente.
 
 ## P3 · Prueba de robustez
