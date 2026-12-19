@@ -4,7 +4,7 @@ Abre las consolas de las dos placas, teclea los comandos de cada prueba y guarda
 en docs/evidencias/ los bytes recibidos, sin retocar. Las pulsaciones las da una
 persona: una ventana dice cuándo pulsar.
 
-    python captura.py <puerto control> <puerto pinza> p1 p2 p2carga p3 led
+    python captura.py <puerto control> <puerto pinza> p1 p2 p2serie3 p3 led
 
 Hay que cerrar antes los monitores, porque un puerto serie solo admite un programa.
 """
@@ -313,38 +313,37 @@ def p2_reposo(b, series=3, n=10):
             b.guardar(f"P2_RT4_reposo_descartada_rep{descartadas}.txt", c, m)
 
 
-def p2_desfavorable(b, series=3, n=10):
+def p2_desfavorable(b, primera=1, series=3, n=10):
     """Telemetria activada y la consola escribiendo sin parar: ctrl help y ctrl
     medidas alternados, cada uno en cuanto termina el anterior.
 
-    En FALLO el lazo saca de la cola la orden del pulsador y la descarta. Una serie
-    en la que la pinza entra en FALLO se guarda como descartada y se repite."""
+    Con esta carga el bus I2C falla a veces y la pinza entra en FALLO, donde el lazo
+    saca de la cola la orden del pulsador y la descarta. Se reconoce en cuanto se ve
+    y la serie sigue. Las series 1 y 2 se hicieron antes de este cambio: entonces, si
+    la pinza entraba en FALLO, la serie se descartaba y se repetia."""
     c = b.ctrl
     c.orden("ctrl telemetria on")
-    k, descartadas = 1, 0
-    while k <= series:
-        if descartadas > 5:
-            raise RuntimeError("demasiadas series en FALLO: revisar los cables del I2C")
+    for k in range(primera, series + 1):
         b.quieta()
         decir(f"P2 desfavorable, serie {k}: {n} pulsaciones")
         rotulo = f"Con carga · serie {k} de {series} · pulsación "
         aviso.poner("espera", "ESPERA", f"{rotulo}1 de {n}")
         m = c.marca()
         c.orden("ctrl medidas borrar")
-        valores, total, en_fallo = [], 0, False
+        valores, total, visto = [], 0, m
         pedir = time.monotonic() + 1
         fin = None
-        while total < n and not en_fallo:
+        while total < n:
             c.orden("ctrl help")
             nuevo, ultima, peor = b.rt4(c.orden("ctrl medidas"))
             ahora = time.monotonic()
-            en_fallo = b"| FALLO " in c.desde(m)
+            en_fallo = b"| FALLO " in c.desde(visto)
             if nuevo > total:
                 if nuevo != total + 1:
                     decir(f"aviso: la cuenta pasa de {total} a {nuevo}")
                 total = nuevo
                 valores.append(ultima)
-                decir(f"  {total}: {ultima} ms")
+                decir(f"  {total}: {ultima} ms" + (" (en FALLO)" if en_fallo else ""))
                 aviso.poner("espera", "ESPERA", f"{rotulo}{min(total + 1, n)} de {n}")
                 pedir, fin = ahora + 3, None
             elif pedir and ahora > pedir:
@@ -352,16 +351,14 @@ def p2_desfavorable(b, series=3, n=10):
                 pedir, fin = None, ahora + PLAZO_PULSACION_S
             elif fin and ahora > fin:
                 raise TimeoutError("no llega ninguna pulsacion")
+            visto = c.marca()
+            if en_fallo:
+                decir("la pinza ha entrado en FALLO: se reconoce y se sigue")
+                c.orden("ctrl reconocer")
+                visto = c.marca()
         c.orden("ctrl medidas")
-        if en_fallo:
-            descartadas += 1
-            decir(f"la pinza ha entrado en FALLO: serie {k} descartada, valores {valores}")
-            b.guardar(f"P2_RT4_desfavorable_descartada_rep{descartadas}.txt", c, m)
-            c.orden("ctrl reconocer")
-            continue
         b.guardar(f"P2_RT4_desfavorable_serie{k}.txt", c, m)
         decir(f"serie {k}: valores {valores}, peor {peor}")
-        k += 1
     c.orden("ctrl telemetria off")
 
 
@@ -371,9 +368,9 @@ def p2(b):
     p2_desfavorable(b)
 
 
-def p2_carga(b):
+def p2_serie3(b):
     b.arrancar()
-    p2_desfavorable(b)
+    p2_desfavorable(b, primera=3)
 
 
 def p3(b, repeticiones=5):
@@ -443,7 +440,7 @@ def led(b):
     decir(f"LED de alarma: {r}")
 
 
-PRUEBAS = {"p1": p1, "p2": p2, "p2carga": p2_carga, "p3": p3, "led": led}
+PRUEBAS = {"p1": p1, "p2": p2, "p2serie3": p2_serie3, "p3": p3, "led": led}
 
 if __name__ == "__main__":
     if len(sys.argv) < 4 or any(p not in PRUEBAS for p in sys.argv[3:]):
