@@ -1,0 +1,14 @@
+ctrl estado
+Modo APRETANDO. Fuerza 5.01 N (objetivo 5.0, maxima 15)
+Posicion 37.53 mm, consigna 37.28 mm, corriente 164 mA. Alarma apagada
+Plazos del mutex vencidos: 0
+> ctrl estado
+Modo FALLO. Fuerza 4.82 N (objetivo 5.0, maxima 15)
+Posicion 37.52 mm, consigna 37.52 mm, corriente 164 mA. Alarma ENCENDIDA
+Plazos del mutex vencidos: 0
+> ctrl reconocer
+> ctrl estado
+Modo ESPERA. Fuerza 4.62 N (objetivo 5.0, maxima 15)
+Posicion 37.75 mm, consigna 37.52 mm, corriente 153 mA. Alarma apagada
+Plazos del mutex vencidos: 0
+> 

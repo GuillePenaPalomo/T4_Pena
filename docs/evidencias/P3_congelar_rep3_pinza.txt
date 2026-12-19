@@ -1,0 +1,13 @@
+pinza estado
+Posicion 37.54 mm, consigna 37.29 mm, corriente 163 mA, fuerza 4.93 N
+Objeto de 40.0 mm y 2.0 N/mm. Sensor normal. Modelo en marcha, contador 208
+Bus: 2159 consignas recibidas, 2629 medidas enviadas, 0 escrituras rechazadas
+> pinza congelar on
+Actuador congelado: deja de avanzar y su contador no cambia
+> pinza congelar off
+Actuador en marcha
+> pinza estado
+Posicion 37.76 mm, consigna 37.54 mm, corriente 152 mA, fuerza 4.47 N
+Objeto de 40.0 mm y 2.0 N/mm. Sensor normal. Modelo en marcha, contador 168
+Bus: 2336 consignas recibidas, 3041 medidas enviadas, 0 escrituras rechazadas
+> 

@@ -301,7 +301,156 @@ Están todas en `docs/evidencias/`:
 
 ## P3 · Prueba de robustez
 
-Pendiente.
+### Ficha de la prueba
+
+Escrita y subida antes de ejecutar.
+
+| Campo | Contenido |
+| --- | --- |
+| Identificador | PR-CONGELAR |
+| Requisitos | RF4: si el actuador no responde, la pinza pasa a FALLO, enciende la alarma y solo sale con la orden de reconocer. RT3, firme: la alarma se enciende antes de 50 ms desde la primera de las lecturas fallidas seguidas |
+| Aspecto | Robustez y temporal |
+| Avería | El actuador se atasca con un objeto agarrado: `pinza congelar on` |
+| Procedimiento | Con la pinza apretando el objeto por omisión a 5 N: `ctrl medidas borrar`, telemetría activada y `pinza congelar on`. Se mira el modo y RT3. Después se reconoce con la avería presente, se pide cerrar, se repara con `pinza congelar off`, se comprueba que nada cambia solo, y se reconoce |
+| Condiciones | Dos placas, sin la compilación de prueba |
+| Qué se mide y cómo | El modo y la alarma, con la telemetría y `ctrl estado`. RT3, con `ctrl medidas`: lo anota el vigilante al encender la alarma |
+| Criterio de aceptación | En todas las repeticiones: FALLO y alarma encendida, RT3 ≤ 50 ms (`RT3_MAX_US`), la alarma no se apaga mientras dura la avería, y ESPERA con la alarma apagada al reconocer ya reparada |
+| Repeticiones | Cinco |
+| Evidencia | `docs/evidencias/P3_congelar_rep1_control.txt` y `_pinza.txt`, hasta `rep5` |
+| Resultado | Cumple en las cinco. RT3 de 28,7 a 38,8 ms |
+
+### Lo esperado
+
+1. **Qué se detecta.** El bus sigue funcionando y las transacciones I2C terminan
+   sin error. Lo que delata la avería es el contador del actuador, que deja de
+   avanzar: `apriete` lo compara con el de la lectura anterior y, si es el mismo,
+   da la lectura por fallida.
+2. **Qué hace el sistema.** Desde la primera lectura fallida, el lazo deja de
+   enviar consignas. Con tres seguidas, el vigilante enciende la alarma en su
+   siguiente comprobación y pone la orden de FALLO en cabeza de la cola. El lazo
+   entra en FALLO en su ciclo siguiente.
+3. **En cuánto tiempo.** La tercera lectura fallida llega 20 ms después de la
+   primera, y el vigilante mira cada 20 ms: RT3 queda entre 20 y 40 ms, por debajo
+   de los 50. Las dos tareas se activan con el mismo tick y con un desfase que se
+   fija al arrancar, así que dentro de un mismo arranque solo deberían salir dos
+   valores, separados 10 ms, según si el lazo falla en un ciclo par o impar del
+   vigilante. En la puesta en marcha, antes de esta ficha, salió un RT3 de 29,5 ms.
+   El otro valor sería entonces unos 39,5 ms.
+4. **Cómo se sale.** Reconocer con la avería presente no sirve: la alarma no se
+   apaga y el vigilante devuelve la pinza a FALLO. En FALLO, la orden de cerrar no
+   se atiende. Reparar el actuador tampoco basta: la pinza sigue en FALLO hasta
+   que se reconoce. Entonces pasa a ESPERA y la alarma se apaga.
+5. **Qué pasa con el objeto.** Al entrar en FALLO la consigna pasa a ser la
+   posición medida, unos 37,5 mm, y no los 37,25 mm con los que apretaba. Cuando
+   el actuador vuelve, la pinza no suelta el objeto, pero aprieta algo menos: con
+   las rigideces del modelo, 20 y 2 N/mm, la posición de equilibrio es
+   (2·40 + 20·37,5)/22 = 37,7 mm, que son unos 4,5 N en lugar de 5.
+
+### Resultados
+
+**Las cinco repeticiones cumplen el criterio de aceptación.**
+
+| Repetición | Pasa a FALLO con la alarma | RT3 | Reconocer con la avería | Reparar sin reconocer | Reparar y reconocer | Posición y fuerza real al final |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Sí | 38,8 ms | Sigue en FALLO, alarma encendida | Sigue en FALLO | ESPERA, alarma apagada | 37,68 mm, 4,64 N |
+| 2 | Sí | 38,7 ms | Igual | Igual | Igual | 37,73 mm, 4,55 N |
+| 3 | Sí | 28,7 ms | Igual | Igual | Igual | 37,76 mm, 4,47 N |
+| 4 | Sí | 28,7 ms | Igual | Igual | Igual | 37,69 mm, 4,62 N |
+| 5 | Sí | 28,7 ms | Igual | Igual | Igual | 37,68 mm, 4,64 N |
+
+**Evidencias.** La consola del control está en
+[`P3_congelar_rep1_control.txt`](docs/evidencias/P3_congelar_rep1_control.txt) a
+`rep5`, y la de la pinza, en
+[`P3_congelar_rep1_pinza.txt`](docs/evidencias/P3_congelar_rep1_pinza.txt) a `rep5`.
+En las cinco no se miró el LED. Se hizo después otra ejecución para comprobarlo a
+simple vista: se encendió con la avería y se apagó al reconocer, ya reparada
+([`P3_led_alarma_control.txt`](docs/evidencias/P3_led_alarma_control.txt)).
+
+**Esperado y observado, punto por punto:**
+
+| | Esperado | Observado |
+| --- | --- | --- |
+| 1. Qué se detecta | El contador del actuador deja de avanzar, sin errores en el bus | Igual. No hay ningún mensaje de error del I2C, y `ctrl medidas` cuenta de 108 a 113 ciclos con el actuador sin responder |
+| 2. Qué hace el sistema | Alarma y paso a FALLO | Igual. La telemetría muestra el cambio de APRETANDO a FALLO entre dos líneas seguidas |
+| 3. En cuánto tiempo | RT3 entre 20 y 40 ms, con dos valores separados 10 ms: unos 29,5 y 39,5 ms | 28,7 ms tres veces y 38,7 o 38,8 ms dos veces. Son dos valores separados 10 ms, pero los dos salen 0,8 ms por debajo de lo previsto |
+| 4. Cómo se sale | Solo con la avería reparada y después la orden de reconocer | Igual. La orden de cerrar, en FALLO, no se atendió |
+| 5. Qué pasa con el objeto | No se suelta. Unos 37,7 mm y 4,5 N | No se suelta. De 37,68 a 37,76 mm y de 4,47 a 4,64 N |
+
+La diferencia del punto 3 está en el dato de partida. Los 29,5 ms salieron en otro
+arranque, y lo que se fija al arrancar es el desfase entre las dos tareas y el
+bus. Lo que la ficha deducía, los 10 ms entre los dos valores, sí se cumple.
+
+**Quién lo detecta y con qué dato.** Lo detectan dos tareas en cadena. `apriete` ve
+que el contador de la medida I2C es el mismo que en la lectura anterior y da la
+lectura por fallida. `vigilante` cuenta esas lecturas, y con tres seguidas enciende
+la alarma y ordena el FALLO. Entre la primera lectura fallida y la alarma pasan
+como mucho 38,8 ms, con un límite de 50. RT3 empieza a contar en esa lectura y no
+cuando el actuador se atasca. El atasco puede ser hasta un ciclo anterior, 10 ms.
+
+**Qué no puede detectar.** El contador solo dice que el controlador del actuador
+sigue trabajando. Estas averías no pasan por él:
+
+- Un actuador bloqueado mecánicamente con su controlador en marcha. El contador
+  avanza, la posición no cambia, y nadie compara la posición con la consigna.
+- Un sensor de fuerza averiado que dé valores creíbles, por ejemplo fijo en 5 N. El
+  lazo creería que ya aprieta bien.
+- Una lectura I2C corrupta que termina sin error. Esto no es una suposición: pasó
+  durante las pruebas, como se explica a continuación.
+
+### Un hallazgo no previsto: lecturas corruptas que se dan por buenas
+
+En la repetición 1 se contaron tres ciclos con sobrefuerza que nadie había
+provocado, con la fuerza en unos 5 N. En P1 habían salido otros cinco. Para buscar
+la causa se hizo un diagnóstico sin tocar las placas
+([`P3_sobrefuerzas_diagnostico.txt`](docs/evidencias/P3_sobrefuerzas_diagnostico.txt)):
+60 s con la pinza abierta, diez cierres y aperturas, y 60 s apretando. No salió
+ninguna.
+
+El rastro apareció en una de las series de P2
+([`P2_RT4_desfavorable_fallo_serie1.txt`](docs/evidencias/P2_RT4_desfavorable_fallo_serie1.txt)):
+
+```
+T 185141 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 654.49 mm | cons 80.00 mm | I 65535 mA
+```
+
+La fuerza es correcta. La posición y la corriente son imposibles: la corriente
+tiene sus 16 bits a 1 y la posición, casi todos. La transacción acabó sin error y
+el contador había cambiado, así que el lazo dio la lectura por buena. Los
+65 535 mA pasan del máximo de 450 y activan la protección de sobrefuerza, que
+lleva la consigna a la posición medida más 0,5 mm, con el tope de la apertura
+máxima, 80 mm. **Con una sola lectura corrupta, la pinza abre y puede soltar el
+objeto.** En P1 se ve también el efecto: entre los 273 841 y los 273 941 ms, con la
+pinza apretando y sin orden de abrir, la consigna saltó de 37,21 a 78,44 mm y la
+pinza soltó el objeto y volvió a cerrar
+([`P1_sesion_completa.txt`](docs/evidencias/P1_sesion_completa.txt)).
+
+**Cuándo pasa.** La primera sospecha fue un mal contacto del cableado al usar el
+pulsador. Era falsa. Se midió sin tocar las placas, cambiando solo lo que hace el
+control ([`P3_errores_segun_la_carga.txt`](docs/evidencias/P3_errores_segun_la_carga.txt)):
+
+| Situación | Duración | Errores declarados por el I2C | Ciclos con sobrefuerza | Lecturas fallidas |
+| --- | --- | --- | --- | --- |
+| Quieta, sin escribir en la consola | 45 s | 0 | 0 | 0 |
+| Quieta, con telemetría | 45 s | 0 | 0 | 0 |
+| Quieta, con telemetría y la consola escribiendo sin parar | 60 s | 2 | 14 | 4 |
+| Cerrando y abriendo, sin escribir | 45 s | 0 | 0 | 0 |
+| Cerrando y abriendo, con telemetría y la consola escribiendo sin parar | 60 s | 1 | 7 | 2 |
+
+Los errores dependen de la carga de la consola, y no de que la pinza se mueva ni
+del pulsador. Es la misma carga que la condición desfavorable de P2, donde además
+llevaron la pinza a FALLO varias veces.
+
+**Lo que no se sabe.** No se ha averiguado por qué la consola estropea las
+lecturas. Una hipótesis, sin comprobar, es que sus interrupciones retrasen la
+atención del I2C en el ESP32 clásico. Tampoco está demostrado que los tres ciclos de
+la repetición 1 tengan la misma causa: la telemetría solo muestra uno de cada diez
+ciclos y no dejaron rastro. El README describe un caso parecido, 0xFF en todos los
+bytes sin error, cuando el esclavo deja de transmitir a mitad de una lectura.
+
+La corrección sería que `actuador_leer()` rechazara una posición mayor que la
+apertura máxima y que la lectura contara como fallida. No se ha hecho, para no
+cambiar el sistema entre unas medidas y otras. Una suma de comprobación en la
+trama cubriría también los valores corruptos que caen dentro del rango.
 
 ## P4 · Contraste con el análisis
 
