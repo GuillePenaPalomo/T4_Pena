@@ -1,0 +1,957 @@
+ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        3 medidas, ultima    130.0 ms, peor    130.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida           5 medidas, ultima     37.7 ms, peor     37.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl cerrar
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl abrir
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl cerrar
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    140.0 ms, peor    140.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl abrir
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl cerrar
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    130.0 ms, peor    130.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl abrir
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl cerrar
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    130.0 ms, peor    130.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl abrir
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl cerrar
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    130.0 ms, peor    130.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl abrir
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl cerrar
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    130.0 ms, peor    130.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl abrir
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl cerrar
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    130.0 ms, peor    130.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl abrir
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl cerrar
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    130.0 ms, peor    130.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl abrir
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl cerrar
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    130.0 ms, peor    130.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl abrir
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl cerrar
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    130.0 ms, peor    130.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl abrir
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl cerrar
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    120.0 ms, peor    120.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl telemetria on
+> T 152841 ms | APRETANDO | F  4.97 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 152941 ms | APRETANDO | F  4.97 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 153041 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 153141 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 153241 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.49 mm | cons 37.23 mm | I 165 mA
+T 153341 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.49 mm | cons 37.23 mm | I 165 mA
+T 153441 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.49 mm | cons 37.23 mm | I 165 mA
+T 153541 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 153641 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 153741 ms | APRETANDO | F  4.89 N (obj  5.0) | pos 37.48 mm | cons 37.21 mm | I 166 mA
+T 153841 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 153941 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.48 mm | cons 37.21 mm | I 166 mA
+T 154041 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.48 mm | cons 37.21 mm | I 166 mA
+T 154141 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 154241 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 154341 ms | APRETANDO | F  4.62 N (obj  5.0) | pos 37.47 mm | cons 37.18 mm | I 166 mA
+T 154441 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 154541 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 154641 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 154741 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 154841 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 154941 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 155041 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 155141 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 155241 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 168 mA
+T 155341 ms | APRETANDO | F  4.97 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 155441 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 155541 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 155641 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 155741 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.46 mm | cons 37.21 mm | I 167 mA
+T 155841 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 155941 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 156041 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 156141 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 156241 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 156341 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 156441 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 156541 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 156641 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 156741 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 156841 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 156941 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 157041 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.49 mm | cons 37.25 mm | I 165 mA
+T 157141 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.49 mm | cons 37.25 mm | I 165 mA
+T 157241 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 157341 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 157441 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 157541 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 157641 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 157741 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 157841 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 157941 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 158041 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 158141 ms | APRETANDO | F  5.09 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 158241 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.56 mm | cons 37.32 mm | I 162 mA
+T 158341 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.56 mm | cons 37.32 mm | I 162 mA
+T 158441 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 158541 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 158641 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 158741 ms | APRETANDO | F  5.14 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 158841 ms | APRETANDO | F  5.11 N (obj  5.0) | pos 37.54 mm | cons 37.31 mm | I 163 mA
+T 158941 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 159041 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 159141 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 159241 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 159341 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 159441 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 159541 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 159641 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 159741 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 159841 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 159941 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 160041 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.53 mm | cons 37.27 mm | I 164 mA
+T 160141 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 160241 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 160341 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.51 mm | cons 37.25 mm | I 165 mA
+T 160441 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 160541 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 160641 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 160741 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 160841 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 160941 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 161041 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 161141 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 161241 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 161341 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.48 mm | cons 37.21 mm | I 166 mA
+T 161441 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 161541 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 161641 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.48 mm | cons 37.21 mm | I 166 mA
+T 161741 ms | APRETANDO | F  4.89 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 161841 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.46 mm | cons 37.21 mm | I 167 mA
+T 161941 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 162041 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 162141 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 162241 ms | APRETANDO | F  4.87 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 162341 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 162441 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 162541 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 162641 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 162741 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 162841 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 162941 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 163041 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 163141 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 163241 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 163341 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.46 mm | cons 37.21 mm | I 167 mA
+T 163441 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 163541 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 163641 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.46 mm | cons 37.21 mm | I 167 mA
+T 163741 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 163841 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 163941 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 164041 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 164141 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 164241 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 164341 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 164441 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 164541 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.46 mm | cons 37.21 mm | I 167 mA
+T 164641 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 164741 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 164841 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.50 mm | cons 37.24 mm | I 165 mA
+T 164941 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 165041 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 165141 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 165241 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 165341 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 165441 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 165541 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.55 mm | cons 37.30 mm | I 163 mA
+T 165641 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.55 mm | cons 37.30 mm | I 163 mA
+T 165741 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 165841 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 165941 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.56 mm | cons 37.33 mm | I 162 mA
+T 166041 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 166141 ms | APRETANDO | F  5.11 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 166241 ms | APRETANDO | F  5.11 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 166341 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.55 mm | cons 37.30 mm | I 163 mA
+T 166441 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 166541 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 166641 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 166741 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 166841 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 166941 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 167041 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 167141 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 167241 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 167341 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 167441 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 167541 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 167641 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 167741 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 167841 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 167941 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.51 mm | cons 37.25 mm | I 165 mA
+T 168041 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 168141 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.50 mm | cons 37.24 mm | I 165 mA
+T 168241 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 168341 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 168441 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.49 mm | cons 37.23 mm | I 165 mA
+T 168541 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 168641 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 168741 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 168841 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 168941 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 169041 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 169141 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 169241 ms | APRETANDO | F  4.87 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 169341 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 169441 ms | APRETANDO | F  4.86 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 169541 ms | APRETANDO | F  4.86 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 169641 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 169741 ms | APRETANDO | F  4.89 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 169841 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 169941 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 170041 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 170141 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 170241 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 170341 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 170441 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 170541 ms | APRETANDO | F  4.97 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 170641 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 170741 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 170841 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 170941 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 171041 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.46 mm | cons 37.21 mm | I 167 mA
+T 171141 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.45 mm | cons 37.21 mm | I 167 mA
+T 171241 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 171341 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 171441 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 171541 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 171641 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 171741 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 171841 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.48 mm | cons 37.24 mm | I 166 mA
+T 171941 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 172041 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 172141 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 172241 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 172341 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.49 mm | cons 37.25 mm | I 165 mA
+T 172441 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 172541 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 172641 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 172741 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 172841 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 172941 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 173041 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 173141 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 173241 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.55 mm | cons 37.30 mm | I 163 mA
+T 173341 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 173441 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.56 mm | cons 37.32 mm | I 162 mA
+T 173541 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.56 mm | cons 37.32 mm | I 162 mA
+T 173641 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.56 mm | cons 37.33 mm | I 162 mA
+T 173741 ms | APRETANDO | F  5.11 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 173841 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 173941 ms | APRETANDO | F  5.18 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 163 mA
+T 174041 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.55 mm | cons 37.30 mm | I 163 mA
+T 174141 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 174241 ms | APRETANDO | F  5.09 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 174341 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 174441 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 174541 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 174641 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 174741 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 174841 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 174941 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 175041 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 175141 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 175241 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 175341 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.52 mm | cons 37.26 mm | I 164 mA
+T 175441 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 175541 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.51 mm | cons 37.25 mm | I 165 mA
+T 175641 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.51 mm | cons 37.25 mm | I 165 mA
+T 175741 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 175841 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.50 mm | cons 37.24 mm | I 165 mA
+T 175941 ms | APRETANDO | F  4.97 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 176041 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 176141 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 176241 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 176341 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 176441 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 176541 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 176641 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 176741 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 176841 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 176941 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 177041 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 177141 ms | APRETANDO | F  4.86 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 177241 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 177341 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 177441 ms | APRETANDO | F  4.89 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 177541 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 177641 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 177741 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 177841 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 177941 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 178041 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 178141 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 178241 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 178341 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 178441 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 178541 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 178641 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 178741 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 178841 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 178941 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 179041 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 179141 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 179241 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 179341 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 179441 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 179541 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 179641 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 179741 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 179841 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 179941 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.48 mm | cons 37.24 mm | I 166 mA
+T 180041 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 180141 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 180241 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 180341 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.51 mm | cons 37.27 mm | I 165 mA
+T 180441 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.53 mm | cons 37.27 mm | I 164 mA
+T 180541 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 180641 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 180741 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 180841 ms | APRETANDO | F  5.09 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 180941 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 181041 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 181141 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 162 mA
+T 181241 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 181341 ms | APRETANDO | F  5.11 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 181441 ms | APRETANDO | F  5.11 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 181541 ms | APRETANDO | F  5.14 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 163 mA
+T 181641 ms | APRETANDO | F  5.11 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 181741 ms | APRETANDO | F  5.11 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 181841 ms | APRETANDO | F  5.09 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 181941 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 182041 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 182141 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 182241 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 182341 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 182441 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 182541 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 182641 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 182741 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 182841 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 182941 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 183041 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.52 mm | cons 37.26 mm | I 164 mA
+T 183141 ms | APRETANDO | F  4.97 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 183241 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 183341 ms | APRETANDO | F  4.97 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 183441 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.50 mm | cons 37.24 mm | I 165 mA
+T 183541 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 183641 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.50 mm | cons 37.24 mm | I 165 mA
+T 183741 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 183841 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.49 mm | cons 37.23 mm | I 165 mA
+T 183941 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 184041 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 184141 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 184241 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 184341 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 184441 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 184541 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 184641 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 184741 ms | APRETANDO | F  4.87 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 184841 ms | APRETANDO | F  4.86 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 184941 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 185041 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 185141 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 185241 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 185341 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 185441 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 185541 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 185641 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 185741 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 168 mA
+T 185841 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 185941 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 186041 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 186141 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 186241 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.46 mm | cons 37.21 mm | I 167 mA
+T 186341 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 186441 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 186541 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 186641 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 186741 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 186841 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 186941 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 187041 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 187141 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 187241 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.48 mm | cons 37.24 mm | I 166 mA
+T 187341 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 187441 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.48 mm | cons 37.24 mm | I 166 mA
+T 187541 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 187641 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 187741 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 187841 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 187941 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 188041 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 188141 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 188241 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 188341 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 188441 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 188541 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 188641 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 188741 ms | APRETANDO | F  5.09 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 188841 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.56 mm | cons 37.33 mm | I 162 mA
+T 188941 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.56 mm | cons 37.33 mm | I 162 mA
+T 189041 ms | APRETANDO | F  5.12 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 189141 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 189241 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.55 mm | cons 37.30 mm | I 163 mA
+T 189341 ms | APRETANDO | F  5.11 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 189441 ms | APRETANDO | F  5.11 N (obj  5.0) | pos 37.53 mm | cons 37.30 mm | I 164 mA
+T 189541 ms | APRETANDO | F  5.09 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 189641 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 189741 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 189841 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 189941 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 190041 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 190141 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 190241 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 190341 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 190441 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 190541 ms | APRETANDO | F  4.97 N (obj  5.0) | pos 37.53 mm | cons 37.27 mm | I 164 mA
+T 190641 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 190741 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 190841 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 190941 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 191041 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.50 mm | cons 37.24 mm | I 165 mA
+T 191141 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.50 mm | cons 37.24 mm | I 165 mA
+T 191241 ms | APRETANDO | F  4.97 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 191341 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 191441 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 191541 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 191641 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 191741 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 191841 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 191941 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 192041 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 192141 ms | APRETANDO | F  4.87 N (obj  5.0) | pos 37.48 mm | cons 37.21 mm | I 166 mA
+T 192241 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 192341 ms | APRETANDO | F  4.86 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 192441 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 192541 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 192641 ms | APRETANDO | F  4.87 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 192741 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 192841 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 192941 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 193041 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 193141 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 193241 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 193341 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 193441 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 193541 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 193641 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 193741 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 193841 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 193941 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.46 mm | cons 37.21 mm | I 167 mA
+T 194041 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.45 mm | cons 37.21 mm | I 167 mA
+T 194141 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 194241 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 194341 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 194441 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 194541 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 194641 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 194741 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 194841 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 194941 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 195041 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 195141 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 195241 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 195341 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.49 mm | cons 37.25 mm | I 165 mA
+T 195441 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 195541 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.50 mm | cons 37.26 mm | I 165 mA
+T 195641 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 195741 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.51 mm | cons 37.27 mm | I 165 mA
+T 195841 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 195941 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 196041 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 196141 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 196241 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 196341 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 196441 ms | APRETANDO | F  5.09 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 196541 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.56 mm | cons 37.33 mm | I 162 mA
+T 196641 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 196741 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.56 mm | cons 37.32 mm | I 162 mA
+T 196841 ms | APRETANDO | F  5.11 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 163 mA
+T 196941 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 197041 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.55 mm | cons 37.30 mm | I 163 mA
+T 197141 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 197241 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 197341 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 197441 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 197541 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 197641 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 197741 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 197841 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 197941 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 198041 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 198141 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 198241 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.53 mm | cons 37.27 mm | I 164 mA
+T 198341 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 198441 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 198541 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.52 mm | cons 37.26 mm | I 164 mA
+T 198641 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.51 mm | cons 37.25 mm | I 165 mA
+T 198741 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 198841 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.50 mm | cons 37.24 mm | I 165 mA
+T 198941 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 199041 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.49 mm | cons 37.23 mm | I 165 mA
+T 199141 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.49 mm | cons 37.23 mm | I 165 mA
+T 199241 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 199341 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 199441 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 199541 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 199641 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 199741 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 199841 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 199941 ms | APRETANDO | F  4.86 N (obj  5.0) | pos 37.48 mm | cons 37.21 mm | I 166 mA
+T 200041 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 200141 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 200241 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 200341 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 200441 ms | APRETANDO | F  4.85 N (obj  5.0) | pos 37.49 mm | cons 37.22 mm | I 165 mA
+T 200541 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 200641 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 200741 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 200841 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 200941 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 201041 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 201141 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 201241 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 201341 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 201441 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 201541 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 201641 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.46 mm | cons 37.21 mm | I 167 mA
+T 201741 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.46 mm | cons 37.21 mm | I 167 mA
+T 201841 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 201941 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 202041 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 202141 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 202241 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 202341 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 202441 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 202541 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.49 mm | cons 37.25 mm | I 165 mA
+T 202641 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 202741 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 202841 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 202941 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.49 mm | cons 37.25 mm | I 165 mA
+T 203041 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 203141 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.53 mm | cons 37.27 mm | I 164 mA
+T 203241 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 203341 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 203441 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 203541 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 203641 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 203741 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 203841 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 203941 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 204041 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 162 mA
+T 204141 ms | APRETANDO | F  5.11 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 204241 ms | APRETANDO | F  5.09 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 204341 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 204441 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 204541 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 204641 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 204741 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 204841 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 204941 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 205041 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 205141 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 205241 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 205341 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 205441 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 205541 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 205641 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.52 mm | cons 37.28 mm | I 164 mA
+T 205741 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 205841 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 205941 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 206041 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 206141 ms | APRETANDO | F  4.97 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 206241 ms | APRETANDO | F  4.96 N (obj  5.0) | pos 37.51 mm | cons 37.26 mm | I 165 mA
+T 206341 ms | APRETANDO | F  4.97 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 206441 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.50 mm | cons 37.24 mm | I 165 mA
+T 206541 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 206641 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 206741 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.49 mm | cons 37.23 mm | I 165 mA
+T 206841 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 206941 ms | APRETANDO | F  4.93 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 207041 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 207141 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 207241 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 207341 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 207441 ms | APRETANDO | F  4.91 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 207541 ms | APRETANDO | F  4.87 N (obj  5.0) | pos 37.48 mm | cons 37.21 mm | I 166 mA
+T 207641 ms | APRETANDO | F  4.86 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 207741 ms | APRETANDO | F  4.86 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 207841 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.47 mm | cons 37.21 mm | I 166 mA
+T 207941 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 208041 ms | APRETANDO | F  4.89 N (obj  5.0) | pos 37.47 mm | cons 37.20 mm | I 166 mA
+T 208141 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 208241 ms | APRETANDO | F  4.90 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 208341 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.46 mm | cons 37.20 mm | I 167 mA
+T 208441 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 208541 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 208641 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 208741 ms | APRETANDO | F  4.95 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 208841 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 208941 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 209041 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 209141 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.46 mm | cons 37.21 mm | I 167 mA
+T 209241 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.46 mm | cons 37.21 mm | I 167 mA
+T 209341 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 209441 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 209541 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 209641 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.46 mm | cons 37.22 mm | I 167 mA
+T 209741 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 209841 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 209941 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 210041 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.47 mm | cons 37.23 mm | I 166 mA
+T 210141 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 210241 ms | APRETANDO | F  4.94 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 210341 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.47 mm | cons 37.22 mm | I 166 mA
+T 210441 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 210541 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.48 mm | cons 37.23 mm | I 166 mA
+T 210641 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.49 mm | cons 37.24 mm | I 165 mA
+T 210741 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.50 mm | cons 37.25 mm | I 165 mA
+T 210841 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.50 mm | cons 37.26 mm | I 165 mA
+T 210941 ms | APRETANDO | F  5.00 N (obj  5.0) | pos 37.52 mm | cons 37.27 mm | I 164 mA
+T 211041 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 211141 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 211241 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.53 mm | cons 37.28 mm | I 164 mA
+T 211341 ms | APRETANDO | F  5.05 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 211441 ms | APRETANDO | F  5.06 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 211541 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 211641 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 211741 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 211841 ms | APRETANDO | F  5.09 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 211941 ms | APRETANDO | F  5.09 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 212041 ms | APRETANDO | F  5.10 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 212141 ms | APRETANDO | F  5.13 N (obj  5.0) | pos 37.55 mm | cons 37.32 mm | I 162 mA
+T 212241 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.55 mm | cons 37.31 mm | I 163 mA
+T 212341 ms | APRETANDO | F  5.07 N (obj  5.0) | pos 37.55 mm | cons 37.30 mm | I 163 mA
+T 212441 ms | APRETANDO | F  5.09 N (obj  5.0) | pos 37.54 mm | cons 37.30 mm | I 163 mA
+T 212541 ms | APRETANDO | F  5.09 N (obj  5.0) | pos 37.53 mm | cons 37.29 mm | I 164 mA
+T 212641 ms | APRETANDO | F  5.08 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+T 212741 ms | APRETANDO | F  5.04 N (obj  5.0) | pos 37.54 mm | cons 37.29 mm | I 163 mA
+ctrl telemetria off
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria            599 medidas, ultima      0.0 ms, peor      0.0 ms, limite   10.0 ms: cumple
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> ctrl medidas borrar
+Medidas borradas
+> ctrl abrir
+> 

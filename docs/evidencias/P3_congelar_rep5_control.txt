@@ -1,0 +1,53 @@
+ctrl medidas borrar
+Medidas borradas
+> ctrl telemetria on
+> T 46341 ms | APRETANDO | F  4.88 N (obj  5.0) | pos 37.48 mm | cons 37.22 mm | I 166 mA
+T 46441 ms | APRETANDO | F  4.92 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 167 mA
+T 46541 ms | APRETANDO | F  4.98 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 168 mA
+T 46641 ms | APRETANDO | F  5.01 N (obj  5.0) | pos 37.45 mm | cons 37.19 mm | I 168 mA
+T 46741 ms | APRETANDO | F  4.99 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 46841 ms | APRETANDO | F  5.02 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 46941 ms | APRETANDO | F  5.03 N (obj  5.0) | pos 37.45 mm | cons 37.20 mm | I 167 mA
+T 47041 ms | FALLO     | F  5.04 N (obj  5.0) | pos 37.45 mm | cons 37.45 mm | I 167 mA
+T 47141 ms | FALLO     | F  5.06 N (obj  5.0) | pos 37.45 mm | cons 37.45 mm | I 167 mA
+T 47241 ms | FALLO     | F  5.06 N (obj  5.0) | pos 37.45 mm | cons 37.45 mm | I 167 mA
+T 47341 ms | FALLO     | F  5.06 N (obj  5.0) | pos 37.45 mm | cons 37.45 mm | I 167 mA
+T 47441 ms | FALLO     | F  5.05 N (obj  5.0) | pos 37.45 mm | cons 37.45 mm | I 167 mA
+T 47541 ms | FALLO     | F  5.05 N (obj  5.0) | pos 37.45 mm | cons 37.45 mm | I 167 mA
+T 47641 ms | FALLO     | F  5.07 N (obj  5.0) | pos 37.45 mm | cons 37.45 mm | I 167 mA
+T 47741 ms | FALLO     | F  5.06 N (obj  5.0) | pos 37.45 mm | cons 37.45 mm | I 167 mA
+T 47841 ms | FALLO     | F  5.06 N (obj  5.0) | pos 37.45 mm | cons 37.45 mm | I 167 mA
+T 47941 ms | FALLO     | F  5.07 N (obj  5.0) | pos 37.45 mm | cons 37.45 mm | I 167 mA
+ctrl telemetria off
+> ctrl estado
+Modo FALLO. Fuerza 5.06 N (objetivo 5.0, maxima 15)
+Posicion 37.45 mm, consigna 37.45 mm, corriente 167 mA. Alarma ENCENDIDA
+Plazos del mutex vencidos: 0
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda     sin medidas
+  RT3 fallo -> alarma                       1 medidas, ultima     28.7 ms, peor     28.7 ms, limite   50.0 ms: cumple
+  RT4 pulsacion -> orden atendida        sin medidas
+  RT5 retraso de la telemetria             16 medidas, ultima      0.0 ms, peor      0.0 ms, limite   10.0 ms: cumple
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 112
+> ctrl reconocer
+> ctrl estado
+Modo FALLO. Fuerza 5.09 N (objetivo 5.0, maxima 15)
+Posicion 37.45 mm, consigna 37.45 mm, corriente 167 mA. Alarma ENCENDIDA
+Plazos del mutex vencidos: 0
+> ctrl cerrar
+> ctrl estado
+Modo FALLO. Fuerza 5.22 N (objetivo 5.0, maxima 15)
+Posicion 37.45 mm, consigna 37.45 mm, corriente 167 mA. Alarma ENCENDIDA
+Plazos del mutex vencidos: 0
+> ctrl estado
+Modo FALLO. Fuerza 4.66 N (objetivo 5.0, maxima 15)
+Posicion 37.68 mm, consigna 37.45 mm, corriente 156 mA. Alarma ENCENDIDA
+Plazos del mutex vencidos: 0
+> ctrl reconocer
+> ctrl estado
+Modo ESPERA. Fuerza 4.63 N (objetivo 5.0, maxima 15)
+Posicion 37.68 mm, consigna 37.45 mm, corriente 156 mA. Alarma apagada
+Plazos del mutex vencidos: 0
+> 
