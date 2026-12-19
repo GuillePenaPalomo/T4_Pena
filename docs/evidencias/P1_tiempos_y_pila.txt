@@ -1,0 +1,22 @@
+ctrl tiempos
+Tiempo de CPU por activacion (sin esperas ni expulsiones):
+  vigilante    14631 activaciones, medio    27.0 us, max     99 us, periodo  20 ms, max/periodo  0.49 %
+  apriete      29262 activaciones, medio   585.0 us, max    867 us, periodo  10 ms, max/periodo  8.67 %
+  pulsador        54 activaciones, medio    69.1 us, max     97 us, por evento
+  telemetria    2926 activaciones, medio  2057.3 us, max   2486 us, periodo 100 ms, max/periodo  2.49 %
+Suma de max/periodo de las tres periodicas: 11.65 %
+> ctrl pila
+Pila de cada tarea desde el arranque, en bytes:
+  vigilante   asignada  3072, minima libre  2652, usada como mucho   420, margen  86.3 %
+  apriete     asignada  4096, minima libre  3004, usada como mucho  1092, margen  73.3 %
+  telemetria  asignada  4096, minima libre  2912, usada como mucho  1184, margen  71.1 %
+  pulsador    asignada  3072, minima libre  2508, usada como mucho   564, margen  81.6 %
+  consola     asignada  4096, minima libre  2680, usada como mucho  1416, margen  65.4 %
+> ctrl pila
+Pila de cada tarea desde el arranque, en bytes:
+  vigilante   asignada  3072, minima libre  2652, usada como mucho   420, margen  86.3 %
+  apriete     asignada  4096, minima libre  3004, usada como mucho  1092, margen  73.3 %
+  telemetria  asignada  4096, minima libre  2912, usada como mucho  1184, margen  71.1 %
+  pulsador    asignada  3072, minima libre  2508, usada como mucho   564, margen  81.6 %
+  consola     asignada  4096, minima libre  2680, usada como mucho  1416, margen  65.4 %
+> 
