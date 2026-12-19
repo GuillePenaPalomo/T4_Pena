@@ -2,7 +2,7 @@
 
 Abre las consolas de las dos placas, teclea los comandos de cada prueba y guarda
 en docs/evidencias/ los bytes recibidos, sin retocar. Las pulsaciones las da una
-persona: un pitido agudo pide la siguiente y uno grave confirma la que ha llegado.
+persona: cada pitido pide una.
 
     python captura.py <puerto control> <puerto pinza> p1 p2 p3 ...
 
@@ -133,7 +133,6 @@ class Banco:
             if time.monotonic() > fin:
                 raise TimeoutError("no llega ninguna pulsacion: revisar el pulsador")
             time.sleep(0.05)
-        pitar(600, 100)
 
     def rt4(self, salida):
         r = RE_RT4.findall(salida)
@@ -178,7 +177,7 @@ def p1(b):
     c.orden("ctrl help")
     c.orden("ctrl medidas")
     c.orden("ctrl " + "x" * 50)
-    decir("P1: 12 pulsaciones. Pulsar una vez despues de cada pitido agudo")
+    decir("P1: 12 pulsaciones. Pulsar una vez despues de cada pitido")
     for i in range(12):
         b.pulsacion()
         decir(f"P1: pulsacion {i + 1} de 12")
@@ -217,7 +216,7 @@ def p2_reposo(b, series=3, n=10):
     c = b.ctrl
     c.orden("ctrl telemetria off")
     for k in range(1, series + 1):
-        decir(f"P2 en reposo, serie {k}: {n} pulsaciones, una tras cada pitido agudo")
+        decir(f"P2 en reposo, serie {k}: {n} pulsaciones, una tras cada pitido")
         m = c.marca()
         c.orden("ctrl medidas borrar")
         valores, total = [], 0
@@ -241,7 +240,7 @@ def p2_desfavorable(b, series=3, n=10):
     c.orden("ctrl telemetria on")
     for k in range(1, series + 1):
         b.quieta()
-        decir(f"P2 desfavorable, serie {k}: {n} pulsaciones, una tras cada pitido agudo")
+        decir(f"P2 desfavorable, serie {k}: {n} pulsaciones, una tras cada pitido")
         m = c.marca()
         c.orden("ctrl medidas borrar")
         valores, total = [], 0
@@ -257,7 +256,6 @@ def p2_desfavorable(b, series=3, n=10):
                 total = nuevo
                 valores.append(ultima)
                 decir(f"  {total}: {ultima} ms")
-                threading.Thread(target=pitar, args=(600, 100), daemon=True).start()
                 pedir, fin = ahora + 3, None
             elif pedir and ahora > pedir:
                 threading.Thread(target=pitar, args=(1800, 150), daemon=True).start()
