@@ -1,0 +1,11 @@
+ctrl medidas borrar
+Medidas borradas
+> ctrl medidas
+Requisitos temporales:
+  RT1 sobrefuerza -> deja de cerrar      sin medidas
+  RT2 contacto -> fuerza en la banda        1 medidas, ultima    120.0 ms, peor    120.0 ms, limite  300.0 ms: cumple
+  RT3 fallo -> alarma                    sin medidas
+  RT4 pulsacion -> orden atendida          13 medidas, ultima     35.2 ms, peor     38.7 ms, limite   50.0 ms: cumple
+  RT5 retraso de la telemetria           sin medidas
+Ciclos con sobrefuerza: 0. Ciclos con el actuador sin responder: 0
+> 
