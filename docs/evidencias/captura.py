@@ -2,9 +2,9 @@
 
 Abre las consolas de las dos placas, teclea los comandos de cada prueba y guarda
 en docs/evidencias/ los bytes recibidos, sin retocar. Las pulsaciones las da una
-persona: un pitido agudo pide la siguiente y uno grave confirma la que ha llegado.
+persona: una ventana dice cuándo pulsar.
 
-    python captura.py <puerto control> <puerto pinza> p1 p2 p3 ...
+    python captura.py <puerto control> <puerto pinza> p1 p2 p2serie3 p3 led
 
 Hay que cerrar antes los monitores, porque un puerto serie solo admite un programa.
 """
@@ -13,16 +13,9 @@ import re
 import sys
 import threading
 import time
+import tkinter
 
 import serial
-
-try:
-    import winsound
-    def pitar(hz, ms):
-        winsound.Beep(hz, ms)
-except ImportError:
-    def pitar(hz, ms):
-        print("\a", end="", flush=True)
 
 AQUI = pathlib.Path(__file__).resolve().parent
 PLAZO_PULSACION_S = 120
@@ -35,6 +28,83 @@ RE_PANEL = re.compile(rb"SIM \| pos\s+([\d.]+) mm \| cons\s+([\d.]+) mm")
 
 def decir(texto):
     print(f"[{time.strftime('%H:%M:%S')}] {texto}", flush=True)
+
+
+class Aviso:
+    """Ventana siempre visible que dice a la persona lo que tiene que hacer. Tkinter
+    solo se puede tocar desde su hilo, así que las pruebas dejan aquí lo que hay que
+    mostrar y la ventana lo recoge."""
+
+    COLORES = {"pulsa": "#1a9c3c", "espera": "#555555", "mira": "#b36b00"}
+
+    def __init__(self):
+        self.ahora = ("espera", "Preparando...", "")
+        self.botones, self.respuesta = [], None
+
+    def poner(self, estado, grande, pequeno=""):
+        self.ahora = (estado, grande, pequeno)
+
+    def preguntar(self, grande, pequeno, opciones):
+        """Muestra unos botones y espera a que se pulse uno."""
+        self.respuesta = None
+        self.botones = list(opciones)
+        self.poner("mira", grande, pequeno)
+        while self.respuesta is None:
+            time.sleep(0.05)
+        self.botones = []
+        return self.respuesta
+
+    def ejecutar(self, trabajo):
+        """Abre la ventana y hace el trabajo en otro hilo. Devuelve su error, si hay."""
+        v = tkinter.Tk()
+        v.title("Taller 4")
+        v.geometry("760x380")
+        v.attributes("-topmost", True)
+        grande = tkinter.Label(v, font=("Segoe UI", 40, "bold"), fg="white", wraplength=720)
+        grande.pack(expand=True, fill="both")
+        pequeno = tkinter.Label(v, font=("Segoe UI", 18), fg="white", wraplength=720)
+        pequeno.pack(fill="x")
+        fila = tkinter.Frame(v)
+        fila.pack(pady=12)
+        puestos, error = [], []
+
+        def hilo():
+            try:
+                trabajo()
+            except Exception as e:
+                error.append(e)
+
+        h = threading.Thread(target=hilo, daemon=True)
+
+        def refrescar():
+            estado, g, p = self.ahora
+            color = self.COLORES[estado]
+            for w in (v, grande, pequeno, fila):
+                w.configure(bg=color)
+            grande.configure(text=g)
+            pequeno.configure(text=p)
+            if puestos != self.botones:
+                for w in fila.winfo_children():
+                    w.destroy()
+                puestos[:] = self.botones
+                for o in puestos:
+                    tkinter.Button(fila, text=o, font=("Segoe UI", 18), padx=16, takefocus=0,
+                                   command=lambda o=o: setattr(self, "respuesta", o)
+                                   ).pack(side="left", padx=10)
+            if h.is_alive():
+                v.after(40, refrescar)
+            else:
+                v.destroy()
+
+        h.start()
+        refrescar()
+        v.mainloop()
+        if h.is_alive():
+            return RuntimeError("se ha cerrado la ventana")
+        return error[0] if error else None
+
+
+aviso = Aviso()
 
 
 class Placa:
@@ -123,17 +193,18 @@ class Banco:
                     return float(filas[-1][1])
         raise TimeoutError("la pinza no se queda quieta")
 
-    def pulsacion(self):
+    def pulsacion(self, cuenta):
         """Pide una pulsacion y espera a ver su efecto en la otra placa, para no
         usar la consola del control mientras se mide."""
+        aviso.poner("espera", "ESPERA", cuenta)
         reposo = self.quieta()
-        pitar(1800, 150)
+        aviso.poner("pulsa", "PULSA UNA VEZ", cuenta)
         fin = time.monotonic() + PLAZO_PULSACION_S
         while abs(self.panel()[-1][1] - reposo) < 1.0:
             if time.monotonic() > fin:
                 raise TimeoutError("no llega ninguna pulsacion: revisar el pulsador")
-            time.sleep(0.05)
-        pitar(600, 100)
+            time.sleep(0.02)
+        aviso.poner("espera", "ESPERA", cuenta)
 
     def rt4(self, salida):
         r = RE_RT4.findall(salida)
@@ -177,10 +248,10 @@ def p1(b):
     s.orden("pinza objeto 40 2")
     c.orden("ctrl help")
     c.orden("ctrl medidas")
-    c.orden("\t" * 60)
-    decir("P1: 12 pulsaciones. Pulsar una vez despues de cada pitido agudo")
+    c.orden("ctrl " + "x" * 50)
+    decir("P1: 12 pulsaciones")
     for i in range(12):
-        b.pulsacion()
+        b.pulsacion(f"P1 · pulsación {i + 1} de 12")
         decir(f"P1: pulsacion {i + 1} de 12")
     b.quieta()
     c.orden("ctrl telemetria off")
@@ -214,56 +285,77 @@ def p1(b):
 
 
 def p2_reposo(b, series=3, n=10):
+    """Cada serie necesita n valores sueltos. Si la cuenta salta, es que ha habido
+    mas de una pulsacion seguida: la serie se guarda como descartada y se repite."""
     c = b.ctrl
     c.orden("ctrl telemetria off")
-    for k in range(1, series + 1):
-        decir(f"P2 en reposo, serie {k}: {n} pulsaciones, una tras cada pitido agudo")
+    k, descartadas = 1, 0
+    while k <= series:
+        decir(f"P2 en reposo, serie {k}: {n} pulsaciones")
         m = c.marca()
         c.orden("ctrl medidas borrar")
-        valores, total = [], 0
-        while total < n:
-            b.pulsacion()
+        valores = []
+        while len(valores) < n:
+            b.pulsacion(f"En reposo · serie {k} de {series} · pulsación {len(valores) + 1} de {n}")
             b.quieta()
             nuevo, ultima, peor = b.rt4(c.orden("ctrl medidas"))
-            if nuevo != total + 1:
-                decir(f"aviso: la cuenta pasa de {total} a {nuevo}")
-            total = nuevo
+            if nuevo != len(valores) + 1:
+                decir(f"aviso: la cuenta pasa de {len(valores)} a {nuevo}")
+                break
             valores.append(ultima)
-            decir(f"  {total}: {ultima} ms")
-        b.guardar(f"P2_RT4_reposo_serie{k}.txt", c, m)
-        decir(f"serie {k}: valores {valores}, peor {peor}")
+            decir(f"  {nuevo}: {ultima} ms")
+        if len(valores) == n:
+            b.guardar(f"P2_RT4_reposo_serie{k}.txt", c, m)
+            decir(f"serie {k}: valores {valores}, peor {peor}")
+            k += 1
+        else:
+            descartadas += 1
+            b.guardar(f"P2_RT4_reposo_descartada_rep{descartadas}.txt", c, m)
 
 
-def p2_desfavorable(b, series=3, n=10):
+def p2_desfavorable(b, primera=1, series=3, n=10):
     """Telemetria activada y la consola escribiendo sin parar: ctrl help y ctrl
-    medidas alternados, cada uno en cuanto termina el anterior."""
+    medidas alternados, cada uno en cuanto termina el anterior.
+
+    Con esta carga el bus I2C falla a veces y la pinza entra en FALLO, donde el lazo
+    saca de la cola la orden del pulsador y la descarta. Se reconoce en cuanto se ve
+    y la serie sigue. Las series 1 y 2 se hicieron antes de este cambio: entonces, si
+    la pinza entraba en FALLO, la serie se descartaba y se repetia."""
     c = b.ctrl
     c.orden("ctrl telemetria on")
-    for k in range(1, series + 1):
+    for k in range(primera, series + 1):
         b.quieta()
-        decir(f"P2 desfavorable, serie {k}: {n} pulsaciones, una tras cada pitido agudo")
+        decir(f"P2 desfavorable, serie {k}: {n} pulsaciones")
+        rotulo = f"Con carga · serie {k} de {series} · pulsación "
+        aviso.poner("espera", "ESPERA", f"{rotulo}1 de {n}")
         m = c.marca()
         c.orden("ctrl medidas borrar")
-        valores, total = [], 0
+        valores, total, visto = [], 0, m
         pedir = time.monotonic() + 1
         fin = None
         while total < n:
             c.orden("ctrl help")
             nuevo, ultima, peor = b.rt4(c.orden("ctrl medidas"))
             ahora = time.monotonic()
+            en_fallo = b"| FALLO " in c.desde(visto)
             if nuevo > total:
                 if nuevo != total + 1:
                     decir(f"aviso: la cuenta pasa de {total} a {nuevo}")
                 total = nuevo
                 valores.append(ultima)
-                decir(f"  {total}: {ultima} ms")
-                threading.Thread(target=pitar, args=(600, 100), daemon=True).start()
+                decir(f"  {total}: {ultima} ms" + (" (en FALLO)" if en_fallo else ""))
+                aviso.poner("espera", "ESPERA", f"{rotulo}{min(total + 1, n)} de {n}")
                 pedir, fin = ahora + 3, None
             elif pedir and ahora > pedir:
-                threading.Thread(target=pitar, args=(1800, 150), daemon=True).start()
+                aviso.poner("pulsa", "PULSA UNA VEZ", f"{rotulo}{total + 1} de {n}")
                 pedir, fin = None, ahora + PLAZO_PULSACION_S
             elif fin and ahora > fin:
                 raise TimeoutError("no llega ninguna pulsacion")
+            visto = c.marca()
+            if en_fallo:
+                decir("la pinza ha entrado en FALLO: se reconoce y se sigue")
+                c.orden("ctrl reconocer")
+                visto = c.marca()
         c.orden("ctrl medidas")
         b.guardar(f"P2_RT4_desfavorable_serie{k}.txt", c, m)
         decir(f"serie {k}: valores {valores}, peor {peor}")
@@ -274,6 +366,11 @@ def p2(b):
     b.arrancar()
     p2_reposo(b)
     p2_desfavorable(b)
+
+
+def p2_serie3(b):
+    b.arrancar()
+    p2_desfavorable(b, primera=3)
 
 
 def p3(b, repeticiones=5):
@@ -318,13 +415,45 @@ def p3(b, repeticiones=5):
         decir(f"P3 repeticion {k}: RT3 {r[0][1].decode() if r else 'sin medida'} ms")
 
 
-PRUEBAS = {"p1": p1, "p2": p2, "p3": p3}
+def led(b):
+    """Una repeticion mas de P3 para comprobar a simple vista el LED de alarma."""
+    c, s = b.ctrl, b.pinza
+    b.arrancar()
+    aviso.preguntar("MIRA EL LED DE ALARMA", "Ahora debería estar apagado. Pulsa el botón de "
+                    "la pantalla y síguelo mirando 10 segundos.", ["Lo estoy mirando"])
+    c.orden("ctrl cerrar")
+    b.quieta()
+    mc = c.marca()
+    c.orden("ctrl estado")
+    aviso.poner("mira", "MIRA EL LED", "Avería provocada")
+    s.orden("pinza congelar on")
+    time.sleep(5)
+    c.orden("ctrl estado")
+    s.orden("pinza congelar off")
+    c.orden("ctrl reconocer")
+    aviso.poner("mira", "MIRA EL LED", "Avería reparada y reconocida")
+    time.sleep(4)
+    c.orden("ctrl estado")
+    b.guardar("P3_led_alarma_control.txt", c, mc)
+    r = aviso.preguntar("¿Qué ha hecho el LED?", "", ["Se encendió y se apagó",
+                        "No se encendió", "Otra cosa"])
+    decir(f"LED de alarma: {r}")
+
+
+PRUEBAS = {"p1": p1, "p2": p2, "p2serie3": p2_serie3, "p3": p3, "led": led}
 
 if __name__ == "__main__":
     if len(sys.argv) < 4 or any(p not in PRUEBAS for p in sys.argv[3:]):
         sys.exit(__doc__)
-    banco = Banco(sys.argv[1], sys.argv[2])
-    for prueba in sys.argv[3:]:
-        PRUEBAS[prueba](banco)
-    decir("terminado")
-    pitar(1200, 600)
+
+    def trabajo():
+        banco = Banco(sys.argv[1], sys.argv[2])
+        aviso.preguntar("¿Empezamos?", "Con la ventana en verde, pulsa y suelta el pulsador de "
+                        "la placa una sola vez. En gris, no lo toques.", ["Empezar"])
+        for prueba in sys.argv[3:]:
+            PRUEBAS[prueba](banco)
+        decir("terminado")
+
+    fallo = aviso.ejecutar(trabajo)
+    if fallo:
+        sys.exit(f"ERROR: {fallo}")

@@ -84,6 +84,7 @@ void app_main(void)
         .pulsador = PIN_PULSADOR,
         .alarma = PIN_ALARMA,
         .nucleo = NUCLEO_CONTROL,
+        .pila_consola = PILA_CONSOLA,
     };
     if (pinza_control_iniciar(&pc) != ESP_OK) {
         printf("El control de la pinza no ha arrancado.\n");

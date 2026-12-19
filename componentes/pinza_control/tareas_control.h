@@ -42,3 +42,7 @@ _Static_assert(configTICK_RATE_HZ == 1000, "el proyecto supone un tick de 1 ms")
  * pulsador. El antirrebote fija la separación mínima entre activaciones. */
 #define PRIO_PULSADOR       6
 #define PILA_PULSADOR       3072
+
+/* La pila de la consola la decide el proyecto, en su main/tareas.h, y llega en
+ * la configuración. Solo la usa el comando ctrl pila. */
+extern uint32_t pila_consola;
