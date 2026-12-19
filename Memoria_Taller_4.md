@@ -69,6 +69,30 @@ dan a mano.
 
 ## P1 · Tiempo de cómputo y pila
 
+### Situaciones desfavorables
+
+Escritas antes de medir, a partir de lo que hace cada tarea en su código:
+
+| Tarea | Qué la hace trabajar más | Cómo se provoca |
+| --- | --- | --- |
+| `vigilante` | La comprobación en la que descubre un fallo: enciende la alarma, anota RT3 con el mutex y envía la orden de FALLO. Las demás solo leen variables atómicas | `pinza congelar on`, tres veces |
+| `apriete` | Un ciclo en APRETANDO con sobrefuerza, que calcula el lazo de fuerza y además anota RT1, o uno que atiende una orden del pulsador y anota RT4 | El objeto se ensancha de 40 a 42 mm con la pinza apretando; cierres y aperturas con el pulsador y con la consola; cambios de objeto y de fuerza |
+| `telemetria` | Las activaciones en las que escribe una línea, una de cada una con `ctrl telemetria on`. Dar formato a los números cuesta mucho más que mirar si está activa | Telemetría activada durante toda la prueba |
+| `pulsador` | La activación que confirma una pulsación, reconstruye el instante del flanco y envía la orden. En los rebotes y al soltar termina antes | 12 pulsaciones a mano |
+| `consola` | Los comandos que dan formato a números reales, como `ctrl medidas`. Solo interesa su pila: no está en `ctrl tiempos` | `ctrl medidas`, `ctrl estado`, `ctrl help`, `ctrl pila` y un comando desconocido largo |
+
+**Justificación.** Cada tarea tiene un camino corto, que es el habitual, y otro
+largo que solo recorre cuando ocurre algo. El máximo solo sirve si se ha
+recorrido el largo, y por eso se provocan a propósito la sobrefuerza, el fallo
+del actuador y las pulsaciones, además de la telemetría.
+
+Aparte, y en otra evidencia, se reinicia la pinza simulada con el control en
+marcha: las transacciones I2C fallan de verdad y el controlador de ESP-IDF puede
+escribir mensajes de error desde `apriete`. Es una avería y no el funcionamiento
+que se analiza en P4, pero también consume tiempo y pila.
+
+### Resultados
+
 Pendiente.
 
 ## P2 · RT4 desde el flanco

@@ -177,7 +177,7 @@ def p1(b):
     s.orden("pinza objeto 40 2")
     c.orden("ctrl help")
     c.orden("ctrl medidas")
-    c.orden("\t" * 60)
+    c.orden("ctrl " + "x" * 50)
     decir("P1: 12 pulsaciones. Pulsar una vez despues de cada pitido agudo")
     for i in range(12):
         b.pulsacion()
