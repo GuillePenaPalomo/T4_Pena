@@ -48,7 +48,8 @@ control ha hecho falta cambiar tres cosas, ninguna en las tareas que se miden:
    otra al compilar, según el chip.
 2. **Umbral de contacto** (`controlador/sdkconfig.defaults`), de 0,5 N a 1,5 N.
    La recta de calibración tiene una ordenada en el origen de unos 142 mV, así
-   que la fuerza leída no baja de 142/125 ≈ 1,1 N aunque la pinza no toque nada.
+   que la fuerza leída no baja de 142/125 ≈ 1,14 N aunque la pinza no toque nada.
+   En placa se lee justo eso con la pinza abierta, 1,14 N.
    Con 0,5 N, la pinza detectaría un contacto falso al empezar a cerrar.
 3. **Destino de compilación** del controlador, `esp32`, y un juego de pines por
    chip en `controlador/main/pines.h`.
@@ -58,6 +59,34 @@ y no se comparan directamente con los del apartado 9 del README, que son de un
 ESP32-S3. RT2 se cuenta desde un contacto que se detecta con más fuerza que en el
 original.
 
+### Cómo se capturan las evidencias
+
+Las evidencias de `docs/evidencias/` son los bytes que salen por la UART de cada
+placa, sin retocar. Los comandos los teclea un guion,
+[`captura.py`](docs/evidencias/captura.py), que abre las dos consolas, guarda lo
+que contestan y avisa con un pitido cuando hay que pulsar. Las pulsaciones se
+dan a mano.
+
+## P1 · Tiempo de cómputo y pila
+
+Pendiente.
+
+## P2 · RT4 desde el flanco
+
+Pendiente.
+
+## P3 · Prueba de robustez
+
+Pendiente.
+
+## P4 · Contraste con el análisis
+
+Pendiente.
+
+## Autoevaluación
+
+Pendiente.
+
 ## Fuentes y herramientas
 
 - Código y documentación de la pinza, en su etiqueta `V01-00`.
@@ -66,6 +95,4 @@ original.
   `soc/esp32/include/soc/adc_channel.h`, para los pines del ADC1; el `i2c_ll.h`
   del ESP32, para la retención del reloj; y la página de GPIO del ESP32 de la
   guía de programación, para los pines descartados.
-- Herramienta de asistencia: Claude Code (Anthropic). Hasta ahora, en la
-  adaptación del controlador al ESP32 clásico, la elección de sus pines, la
-  preparación del repositorio y la redacción de este apartado.
+- Herramienta de asistencia: Claude Code (Anthropic).
